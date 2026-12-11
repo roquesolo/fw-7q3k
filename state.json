@@ -1,0 +1,98 @@
+{
+  "alerted": {
+    "TPE|Next 30 days|premium_economy": {
+      "date": "2026-12-11",
+      "price": 1990,
+      "tier": 3
+    }
+  },
+  "best": {
+    "TPE|Next 30 days|premium_economy": {
+      "date": "2026-12-11",
+      "price": 1990
+    }
+  },
+  "board": {
+    "CEB|July 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-07",
+      "price": 1973,
+      "ret": "2027-07-21",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    "PVG|July 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-20",
+      "price": 2464,
+      "ret": "2027-08-03",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    "PVG|Next 30 days|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2026-12-30",
+      "price": 2472,
+      "ret": "2027-01-13",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
+    "TPE|July 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-31",
+      "price": 2275,
+      "ret": "2027-08-14",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    "TPE|Next 30 days|premium_economy": {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "eva": false,
+      "note": "Sold directly by United",
+      "out": "2026-12-31",
+      "out_route": "1 stop (SFO 1h20m)",
+      "price": 1990,
+      "ret": "2027-01-14",
+      "ret_route": "1 stop (SFO 2h10m)",
+      "seller": "United",
+      "status": "direct",
+      "window": "Next 30 days"
+    }
+  },
+  "history": [
+    {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "city": "Taipei",
+      "level": 3,
+      "link": "https://www.google.com/travel/flights?q=Premium%20Economy%20flights%20from%20DFW%20to%20TPE%20on%202026-12-31%20returning%202027-01-14",
+      "out": "2026-12-31",
+      "price": 1990,
+      "ret": "2027-01-14",
+      "title": "SUPER HIGH ALERT: $1990 Premium Economy DFW-Taipei",
+      "when": "2026-12-11T02:04+00:00",
+      "window": "Next 30 days"
+    }
+  ],
+  "last_summary": ""
+}

@@ -1,0 +1,105 @@
+{
+  "alerts": {
+    "heads_up": 2500,
+    "normal": 2300,
+    "super_high": 2000
+  },
+  "board": [
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-07",
+      "price": 1973,
+      "ret": "2027-07-21",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "eva": false,
+      "note": "Sold directly by United",
+      "out": "2026-12-31",
+      "out_route": "1 stop (SFO 1h20m)",
+      "price": 1990,
+      "ret": "2027-01-14",
+      "ret_route": "1 stop (SFO 2h10m)",
+      "seller": "United",
+      "status": "direct",
+      "window": "Next 30 days"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-31",
+      "price": 2275,
+      "ret": "2027-08-14",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2027-07-20",
+      "price": 2464,
+      "ret": "2027-08-03",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-11T02:04+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Google price, not yet confirmed airline-direct",
+      "out": "2026-12-30",
+      "price": 2472,
+      "ret": "2027-01-13",
+      "status": "screen",
+      "window": "Next 30 days"
+    }
+  ],
+  "cabin_checked": "Premium Economy",
+  "errors": [
+    "Taipei / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
+    "Cebu / Next 30 days: Google Flights Calendar hasn't returned any results for this query.",
+    "Cebu / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
+    "Shanghai / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
+    "direct check Cebu: Google Flights hasn't returned any results for this query."
+  ],
+  "history": [
+    {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "city": "Taipei",
+      "level": 3,
+      "link": "https://www.google.com/travel/flights?q=Premium%20Economy%20flights%20from%20DFW%20to%20TPE%20on%202026-12-31%20returning%202027-01-14",
+      "out": "2026-12-31",
+      "price": 1990,
+      "ret": "2027-01-14",
+      "title": "SUPER HIGH ALERT: $1990 Premium Economy DFW-Taipei",
+      "when": "2026-12-11T02:04+00:00",
+      "window": "Next 30 days"
+    }
+  ],
+  "home": "DFW",
+  "last_run": "2026-12-11T02:04+00:00",
+  "rules": {
+    "long_layover_ok_if_price_under": 800,
+    "max_stops": 2,
+    "one_stop_max_layover_hours": 6,
+    "two_stops_max_layover_hours_each": 4
+  }
+}
