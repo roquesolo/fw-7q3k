@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flight Watch</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Flight Watch">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0f1b2d">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+  :root {
+    --bg: #f4f1ea; --card: #ffffff; --ink: #18202c; --muted: #6b7280; --line: #e5e0d6;
+    --navy: #0f1b2d; --red: #c8372d; --amber: #c27a12; --blue: #2f6fb0; --green: #1f7a4d;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0b1320; --card: #141f31; --ink: #eef1f6; --muted: #93a0b4; --line: #24324a; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  }
+  header { background: var(--navy); color: #fff; padding: 22px 18px 18px; }
+  header h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
+  header .sub { opacity: .75; font-size: 14px; margin-top: 4px; }
+  main { max-width: 760px; margin: 0 auto; padding: 14px 14px 40px; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 22px 4px 8px; }
+  .legend { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .pill { font-size: 12px; padding: 3px 9px; border-radius: 99px; background: rgba(255,255,255,.12); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+  .price { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
+  .t3 { border-left: 5px solid var(--red); }   .t3 .price { color: var(--red); }
+  .t2 { border-left: 5px solid var(--amber); } .t2 .price { color: var(--amber); }
+  .t1 { border-left: 5px solid var(--blue); }  .t1 .price { color: var(--blue); }
+  .t0 { border-left: 5px solid var(--line); }
+  .title { font-weight: 600; }
+  .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
+  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 6px;
+         background: var(--line); color: var(--ink); margin-right: 4px; }
+  .eva { background: #1f7a4d; color: #fff; }
+  .direct { color: var(--green); font-weight: 600; }
+  .empty { color: var(--muted); text-align: center; padding: 22px; }
+  a { color: var(--blue); }
+  .err { background: #fde8e6; color: #7a1d16; border-color: #f3c3be; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+           border-radius: 10px; padding: 8px 12px; }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 4px 10px; }
+  .tabs button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+</style>
+</head>
+<body>
+<header>
+  <h1>✈︎ Flight Watch</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div class="legend">
+    <span class="pill">🚨 under <span id="l3">$2,000</span></span>
+    <span class="pill">🔔 under <span id="l2">$2,300</span></span>
+    <span class="pill">👀 under <span id="l1">$2,500</span></span>
+    <span class="pill">⭐ EVA</span>
+  </div>
+</header>
+<main>
+  <div id="errors"></div>
+  <h2>Alerts sent</h2>
+  <div id="history"></div>
+  <h2>Latest prices by trip</h2>
+  <div class="tabs" id="tabs"></div>
+  <div id="board"></div>
+  <p class="meta" style="text-align:center;margin-top:24px">
+    Only airline-direct, one-ticket round trips that fit your layover rules can trigger an alert.
+    “Google price” rows are early screening prices that haven’t been confirmed yet.
+  </p>
+  <p style="text-align:center"><button onclick="load()">Refresh</button></p>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+const money = n => "$" + Number(n).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const when = iso => { try { return new Date(iso).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); } catch { return iso; } };
+const niceDate = d => d ? new Date(d + "T12:00:00").toLocaleDateString([], {month:"short", day:"numeric", year:"numeric"}) : "";
+let data = null, tab = "All";
+
+function tier(p, a) { if (p == null) return 0; if (p < a.super_high) return 3; if (p < a.normal) return 2; if (p < a.heads_up) return 1; return 0; }
+
+function render() {
+  const a = data.alerts;
+  $("l3").textContent = money(a.super_high); $("l2").textContent = money(a.normal); $("l1").textContent = money(a.heads_up);
+  $("sub").textContent = `From ${data.home} · last checked ${when(data.last_run)} (${data.cabin_checked})`;
+  $("errors").innerHTML = (data.errors || []).length
+    ? `<div class="card err">${data.errors.length} search(es) failed on the last run. Check the Actions tab on GitHub.</div>` : "";
+
+  const h = data.history || [];
+  $("history").innerHTML = h.length ? h.slice(0, 15).map(x => `
+    <div class="card t${x.level}">
+      <div class="row"><div class="title">${esc(x.city)} · ${esc(x.cabin)}</div><div class="price">${money(x.price)}</div></div>
+      <div class="meta">${esc(x.window)} · ${niceDate(x.out)} → ${niceDate(x.ret)}</div>
+      <div class="meta">${/EVA/i.test(x.airlines) ? '<span class="tag eva">EVA</span>' : ""}${esc(x.airlines)}</div>
+      <div class="meta">Alert sent ${when(x.when)} · <a href="${esc(x.link)}" target="_blank" rel="noopener">look it up</a></div>
+    </div>`).join("") : `<div class="card empty">No alerts yet. When a deal hits your price lines, it shows up here and on your phone.</div>`;
+
+  const windows = ["All", ...new Set((data.board || []).map(r => r.window))];
+  $("tabs").innerHTML = windows.map(w => `<button class="${w === tab ? "on" : ""}" data-w="${esc(w)}">${esc(w)}</button>`).join("");
+  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { tab = b.dataset.w; render(); });
+
+  const rows = (data.board || []).filter(r => tab === "All" || r.window === tab);
+  $("board").innerHTML = rows.length ? rows.map(r => {
+    const t = r.status === "direct" ? tier(r.price, a) : 0;
+    const label = r.status === "direct" ? `<span class="direct">✓ Airline-direct</span> · ${esc(r.seller)}`
+                : r.status === "none" ? "No fares listed yet"
+                : r.status === "skipped" ? esc(r.note) : esc(r.note);
+    return `<div class="card t${t}">
+      <div class="row"><div class="title">${esc(r.city)} · ${esc(r.cabin)}</div>
+        <div class="price">${r.price != null ? money(r.price) : "—"}</div></div>
+      <div class="meta">${esc(r.window)}${r.out ? " · " + niceDate(r.out) + " → " + niceDate(r.ret) : ""}</div>
+      ${r.airlines ? `<div class="meta">${r.eva ? '<span class="tag eva">EVA</span>' : ""}${esc(r.airlines)}</div>` : ""}
+      ${r.out_route ? `<div class="meta">Going: ${esc(r.out_route)} · Return: ${esc(r.ret_route)}</div>` : ""}
+      <div class="meta">${label} · checked ${when(r.checked)}</div>
+    </div>`; }).join("") : `<div class="card empty">Nothing checked yet. Run the watcher once on GitHub.</div>`;
+}
+
+async function load() {
+  try {
+    const r = await fetch("status.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error(r.status);
+    data = await r.json(); render();
+  } catch (e) {
+    $("sub").textContent = "No data yet. Run the watcher once on GitHub, then refresh.";
+  }
+}
+load();
+setInterval(load, 10 * 60 * 1000);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+</script>
+</body>
+</html>

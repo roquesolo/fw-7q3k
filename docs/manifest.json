@@ -1,0 +1,9 @@
+{
+  "name": "Flight Watch",
+  "short_name": "Flights",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0f1b2d",
+  "theme_color": "#0f1b2d",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png" }]
+}
