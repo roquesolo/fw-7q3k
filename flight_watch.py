@@ -53,6 +53,8 @@ def serpapi(params, api_key):
     url = SERPAPI_URL + "?" + urllib.parse.urlencode(params)
     with urllib.request.urlopen(url, timeout=90) as r:
         data = json.load(r)
+    if data.get("error") and "returned any results" in data["error"]:
+        return {}  # no fares listed yet - not a failure
     if data.get("error"):
         raise RuntimeError(data["error"])
     return data
