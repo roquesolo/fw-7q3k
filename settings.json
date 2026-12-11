@@ -1,0 +1,41 @@
+{
+  "home_airport": "DFW",
+
+  "destinations": {
+    "TPE": "Taipei",
+    "CEB": "Cebu",
+    "PVG": "Shanghai"
+  },
+
+  "cabin_rotation": [
+    "premium_economy",
+    "business",
+    "premium_economy",
+    "business",
+    "premium_economy",
+    "first"
+  ],
+
+  "trip_length_days": 14,
+
+  "windows": {
+    "Next 30 days": { "type": "rolling", "days_ahead": 30 },
+    "July 2027": { "type": "fixed", "start": "2027-07-01", "end": "2027-07-31" },
+    "Christmas 2027": { "type": "fixed", "start": "2027-12-01", "end": "2027-12-24" }
+  },
+
+  "alerts": {
+    "super_high": 2000,
+    "normal": 2300,
+    "heads_up": 2500
+  },
+
+  "layover_rules": {
+    "max_stops": 2,
+    "one_stop_max_layover_hours": 6,
+    "two_stops_max_layover_hours_each": 4,
+    "long_layover_ok_if_price_under": 800
+  },
+
+  "max_direct_checks_per_run": 2
+}
