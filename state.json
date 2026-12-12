@@ -13,6 +13,27 @@
     }
   },
   "board": {
+    "CEB|Christmas 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "CEB|July 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 4359,
+      "ret": "2027-07-15",
+      "status": "screen",
+      "window": "July 2027"
+    },
     "CEB|July 2027|premium_economy": {
       "cabin": "Premium Economy",
       "checked": "2026-12-11T02:04+00:00",
@@ -22,6 +43,39 @@
       "out": "2027-07-07",
       "price": 1973,
       "ret": "2027-07-21",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    "CEB|Next 30 days|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Above $2500",
+      "out": "2027-01-04",
+      "price": 4524,
+      "ret": "2027-01-18",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
+    "PVG|Christmas 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "PVG|July 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 5277,
+      "ret": "2027-07-15",
       "status": "screen",
       "window": "July 2027"
     },
@@ -37,6 +91,18 @@
       "status": "screen",
       "window": "July 2027"
     },
+    "PVG|Next 30 days|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Above $2500",
+      "out": "2026-12-31",
+      "price": 4769,
+      "ret": "2027-01-14",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
     "PVG|Next 30 days|premium_economy": {
       "cabin": "Premium Economy",
       "checked": "2026-12-11T02:04+00:00",
@@ -49,6 +115,27 @@
       "status": "screen",
       "window": "Next 30 days"
     },
+    "TPE|Christmas 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "TPE|July 2027|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 5861,
+      "ret": "2027-07-15",
+      "status": "screen",
+      "window": "July 2027"
+    },
     "TPE|July 2027|premium_economy": {
       "cabin": "Premium Economy",
       "checked": "2026-12-11T02:04+00:00",
@@ -60,6 +147,18 @@
       "ret": "2027-08-14",
       "status": "screen",
       "window": "July 2027"
+    },
+    "TPE|Next 30 days|business": {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Above $2500",
+      "out": "2026-12-24",
+      "price": 5361,
+      "ret": "2027-01-07",
+      "status": "screen",
+      "window": "Next 30 days"
     },
     "TPE|Next 30 days|premium_economy": {
       "airlines": "United",

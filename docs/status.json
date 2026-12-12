@@ -69,16 +69,109 @@
       "ret": "2027-01-13",
       "status": "screen",
       "window": "Next 30 days"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 4359,
+      "ret": "2027-07-15",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "Above $2500",
+      "out": "2027-01-04",
+      "price": 4524,
+      "ret": "2027-01-18",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Above $2500",
+      "out": "2026-12-31",
+      "price": 4769,
+      "ret": "2027-01-14",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 5277,
+      "ret": "2027-07-15",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Above $2500",
+      "out": "2026-12-24",
+      "price": 5361,
+      "ret": "2027-01-07",
+      "status": "screen",
+      "window": "Next 30 days"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "Above $2500",
+      "out": "2027-07-01",
+      "price": 5861,
+      "ret": "2027-07-15",
+      "status": "screen",
+      "window": "July 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
     }
   ],
-  "cabin_checked": "Premium Economy",
-  "errors": [
-    "Taipei / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
-    "Cebu / Next 30 days: Google Flights Calendar hasn't returned any results for this query.",
-    "Cebu / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
-    "Shanghai / Christmas 2027: Google Flights Calendar hasn't returned any results for this query.",
-    "direct check Cebu: Google Flights hasn't returned any results for this query."
-  ],
+  "cabin_checked": "Business",
+  "errors": [],
   "history": [
     {
       "airlines": "United",
@@ -95,7 +188,7 @@
     }
   ],
   "home": "DFW",
-  "last_run": "2026-12-11T02:04+00:00",
+  "last_run": "2026-12-12T06:35+00:00",
   "rules": {
     "long_layover_ok_if_price_under": 800,
     "max_stops": 2,
