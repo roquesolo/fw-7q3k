@@ -1,21 +1,39 @@
 {
   "alerted": {
+    "CEB|Next 30 days|premium_economy": {
+      "date": "2026-12-14",
+      "price": 1942,
+      "tier": 3
+    },
     "TPE|Next 30 days|premium_economy": {
-      "date": "2026-12-11",
-      "price": 1990,
+      "date": "2026-12-14",
+      "price": 1670,
       "tier": 3
     }
   },
   "best": {
+    "CEB|Next 30 days|premium_economy": {
+      "date": "2026-12-14",
+      "price": 1942
+    },
     "TPE|Next 30 days|premium_economy": {
-      "date": "2026-12-11",
-      "price": 1990
+      "date": "2026-12-14",
+      "price": 1670
     }
   },
   "board": {
     "CEB|Christmas 2027|business": {
       "cabin": "Business",
       "checked": "2026-12-12T06:35+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "CEB|Christmas 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Cebu",
       "code": "CEB",
       "note": "No fares listed yet",
@@ -36,13 +54,13 @@
     },
     "CEB|July 2027|premium_economy": {
       "cabin": "Premium Economy",
-      "checked": "2026-12-11T02:04+00:00",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Cebu",
       "code": "CEB",
       "note": "Google price, not yet confirmed airline-direct",
-      "out": "2027-07-07",
+      "out": "2027-07-29",
       "price": 1973,
-      "ret": "2027-07-21",
+      "ret": "2027-08-12",
       "status": "screen",
       "window": "July 2027"
     },
@@ -58,9 +76,35 @@
       "status": "screen",
       "window": "Next 30 days"
     },
+    "CEB|Next 30 days|premium_economy": {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "checked": "2026-12-14T04:25+00:00",
+      "city": "Cebu",
+      "code": "CEB",
+      "eva": false,
+      "note": "Sold directly by United",
+      "out": "2027-01-04",
+      "out_route": "2 stops (SFO 1h30m, NRT 2h40m)",
+      "price": 1942,
+      "ret": "2027-01-18",
+      "ret_route": "2 stops (NRT 2h40m, IAH 1h37m)",
+      "seller": "United",
+      "status": "direct",
+      "window": "Next 30 days"
+    },
     "PVG|Christmas 2027|business": {
       "cabin": "Business",
       "checked": "2026-12-12T06:35+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "PVG|Christmas 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "No fares listed yet",
@@ -81,13 +125,13 @@
     },
     "PVG|July 2027|premium_economy": {
       "cabin": "Premium Economy",
-      "checked": "2026-12-11T02:04+00:00",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "Google price, not yet confirmed airline-direct",
-      "out": "2027-07-20",
+      "out": "2027-07-19",
       "price": 2464,
-      "ret": "2027-08-03",
+      "ret": "2027-08-02",
       "status": "screen",
       "window": "July 2027"
     },
@@ -105,12 +149,12 @@
     },
     "PVG|Next 30 days|premium_economy": {
       "cabin": "Premium Economy",
-      "checked": "2026-12-11T02:04+00:00",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "Google price, not yet confirmed airline-direct",
       "out": "2026-12-30",
-      "price": 2472,
+      "price": 2369,
       "ret": "2027-01-13",
       "status": "screen",
       "window": "Next 30 days"
@@ -118,6 +162,15 @@
     "TPE|Christmas 2027|business": {
       "cabin": "Business",
       "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    "TPE|Christmas 2027|premium_economy": {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Taipei",
       "code": "TPE",
       "note": "No fares listed yet",
@@ -138,7 +191,7 @@
     },
     "TPE|July 2027|premium_economy": {
       "cabin": "Premium Economy",
-      "checked": "2026-12-11T02:04+00:00",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Taipei",
       "code": "TPE",
       "note": "Google price, not yet confirmed airline-direct",
@@ -163,22 +216,48 @@
     "TPE|Next 30 days|premium_economy": {
       "airlines": "United",
       "cabin": "Premium Economy",
-      "checked": "2026-12-11T02:04+00:00",
+      "checked": "2026-12-14T04:25+00:00",
       "city": "Taipei",
       "code": "TPE",
       "eva": false,
       "note": "Sold directly by United",
-      "out": "2026-12-31",
-      "out_route": "1 stop (SFO 1h20m)",
-      "price": 1990,
-      "ret": "2027-01-14",
-      "ret_route": "1 stop (SFO 2h10m)",
+      "out": "2027-01-12",
+      "out_route": "1 stop (SFO 3h23m)",
+      "price": 1670,
+      "ret": "2027-01-26",
+      "ret_route": "1 stop (SFO 3h45m)",
       "seller": "United",
       "status": "direct",
       "window": "Next 30 days"
     }
   },
   "history": [
+    {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "city": "Taipei",
+      "level": 3,
+      "link": "https://www.google.com/travel/flights?q=Premium%20Economy%20flights%20from%20DFW%20to%20TPE%20on%202027-01-12%20returning%202027-01-26",
+      "out": "2027-01-12",
+      "price": 1670,
+      "ret": "2027-01-26",
+      "title": "SUPER HIGH ALERT: $1670 Premium Economy DFW-Taipei",
+      "when": "2026-12-14T04:25+00:00",
+      "window": "Next 30 days"
+    },
+    {
+      "airlines": "United",
+      "cabin": "Premium Economy",
+      "city": "Cebu",
+      "level": 3,
+      "link": "https://www.google.com/travel/flights?q=Premium%20Economy%20flights%20from%20DFW%20to%20CEB%20on%202027-01-04%20returning%202027-01-18",
+      "out": "2027-01-04",
+      "price": 1942,
+      "ret": "2027-01-18",
+      "title": "SUPER HIGH ALERT: $1942 Premium Economy DFW-Cebu",
+      "when": "2026-12-14T04:25+00:00",
+      "window": "Next 30 days"
+    },
     {
       "airlines": "United",
       "cabin": "Premium Economy",
