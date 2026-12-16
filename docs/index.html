@@ -47,6 +47,8 @@
   .eva { background: #1f7a4d; color: #fff; }
   .direct { color: var(--green); font-weight: 600; }
   .book { margin-top: 8px; font-weight: 700; color: var(--blue); }
+  .prow { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+  .prow:last-child { border-bottom: 0; }
   .empty { color: var(--muted); text-align: center; padding: 22px; }
   a { color: var(--blue); }
   .err { background: #fde8e6; color: #7a1d16; border-color: #f3c3be; }
@@ -71,12 +73,13 @@
   <div id="errors"></div>
   <h2>Alerts sent</h2>
   <div id="history"></div>
-  <h2>Latest prices by trip</h2>
+  <h2>Airline prices</h2>
   <div class="tabs" id="tabs"></div>
   <div id="board"></div>
+  <h2>Didn’t fit your rules</h2>
+  <div id="pending"></div>
   <p class="meta" style="text-align:center;margin-top:24px">
-    Only airline-direct, one-ticket round trips that fit your layover rules can trigger an alert.
-    “Google price” rows are early screening prices that haven’t been confirmed yet.
+    Every price here was read straight off the airline’s own website: one ticket, round trip, Premium Economy or higher.
   </p>
   <p style="text-align:center"><button onclick="load()">Refresh</button></p>
 </main>
@@ -93,63 +96,54 @@ function tier(p, a) { if (p == null) return 0; if (p < a.super_high) return 3; i
 function render() {
   const a = data.alerts;
   $("l3").textContent = money(a.super_high); $("l2").textContent = money(a.normal); $("l1").textContent = money(a.heads_up);
-  $("sub").textContent = `From ${data.home} · last checked ${when(data.last_run)} (${data.cabin_checked})`;
+  $("sub").textContent = data.last_run ? `From ${data.home} · airline websites checked ${when(data.last_run)}` : `From ${data.home} · waiting for the first airline check`;
   $("errors").innerHTML = (data.errors || []).length
-    ? `<div class="card err">${data.errors.length} search(es) failed on the last run. Check the Actions tab on GitHub.</div>` : "";
+    ? `<div class="card err">Couldn’t check last time: ${data.errors.map(esc).join("; ")}</div>` : "";
 
   const h = data.history || [];
   $("history").innerHTML = h.length ? h.slice(0, 15).map((x, i) => `
     <div class="card t${x.level}" style="cursor:pointer" data-k="h${i}">
-      <div class="row"><div class="title">${esc(x.city)} · ${esc(x.cabin)}</div><div class="price">${money(x.price)}</div></div>
+      <div class="row"><div class="title">${esc(x.city)} · ${esc(x.airline || "")} · ${esc(x.cabin)}</div><div class="price">${money(x.price)}</div></div>
       <div class="meta">${esc(x.window)} · ${niceDate(x.out)} → ${niceDate(x.ret)}</div>
       <div class="meta">${/EVA/i.test(x.airlines) ? '<span class="tag eva">EVA</span>' : ""}${esc(x.airlines)}</div>
       <div class="meta">Alert sent ${when(x.when)}</div>
-      <div class="book">${x.book_req ? "Book with " + esc(x.seller || "the airline") + " →" : "Open this flight →"}</div>
+      ${x.book ? `<div class="book">Book on ${esc(x.airline || x.seller || "the airline")}’s website →</div>` : ""}
     </div>`).join("") : `<div class="card empty">No alerts yet. When a deal hits your price lines, it shows up here and on your phone.</div>`;
 
   const windows = ["All", ...new Set((data.board || []).map(r => r.window))];
   $("tabs").innerHTML = windows.map(w => `<button class="${w === tab ? "on" : ""}" data-w="${esc(w)}">${esc(w)}</button>`).join("");
   $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { tab = b.dataset.w; render(); });
 
-  const rows = (data.board || []).filter(r => tab === "All" || r.window === tab);
+  const all = (data.board || []).filter(r => tab === "All" || r.window === tab);
+  const rows = all.filter(r => r.status === "direct");
+  const pending = all.filter(r => r.status !== "direct");
   $("board").innerHTML = rows.length ? rows.map((r, i) => {
     const t = r.status === "direct" ? tier(r.price, a) : 0;
-    const label = r.status === "direct" ? `<span class="direct">✓ Airline-direct</span> · ${esc(r.seller)}`
-                : r.status === "none" ? "No fares listed yet"
-                : r.status === "skipped" ? esc(r.note) : esc(r.note);
+    const label = `<span class="direct">✓ Price from ${esc(r.airline)}’s website</span>`;
     return `<div class="card t${t}" style="cursor:pointer" data-k="r${i}">
-      <div class="row"><div class="title">${esc(r.city)} · ${esc(r.cabin)}</div>
-        <div class="price">${r.price != null ? money(r.price) : "—"}</div></div>
+      <div class="row"><div class="title">${esc(r.city)} · ${esc(r.airline)} · ${esc(r.cabin)}</div>
+        <div class="price">${money(r.price)}</div></div>
       <div class="meta">${esc(r.window)}${r.out ? " · " + niceDate(r.out) + " → " + niceDate(r.ret) : ""}</div>
       ${r.airlines ? `<div class="meta">${r.eva ? '<span class="tag eva">EVA</span>' : ""}${esc(r.airlines)}</div>` : ""}
       ${r.out_route ? `<div class="meta">Going: ${esc(r.out_route)} · Return: ${esc(r.ret_route)}</div>` : ""}
       <div class="meta">${label} · checked ${when(r.checked)}</div>
-      ${r.price != null ? `<div class="book">${r.book_req ? "Book with " + esc(r.seller) + " →" : "Open this flight →"}</div>` : ""}
-    </div>`; }).join("") : `<div class="card empty">Nothing checked yet. Run the watcher once on GitHub.</div>`;
+      ${r.flights ? `<div class="meta">${esc(r.flights)}${r.note ? " · " + esc(r.note) : ""}</div>` : ""}
+      ${r.book ? `<div class="book">Book on ${esc(r.airline)}’s website →</div>` : ""}
+    </div>`; }).join("") : `<div class="card empty">No airline-confirmed prices here yet.</div>`;
+  $("pending").innerHTML = pending.length ? `<div class="card">${pending.map(r => `
+      <div class="prow"><span>${esc(r.city)} · ${esc(r.airline || "")} · ${esc(r.cabin)} · ${esc(r.window)}</span>
+      <span class="meta">${r.status === "skipped" ? money(r.price) + " · layovers too long" : "Checking…"}</span></div>`).join("")}</div>` : "";
   document.querySelectorAll("[data-k]").forEach(el => el.onclick = () => {
     const k = el.dataset.k, n = +k.slice(1);
     go(k[0] === "h" ? h[n] : rows[n], false);
   });
 }
 
-// Book: send the airline's own booking request (lands on the airline's site
-// with this flight picked); otherwise open the flight on Google Flights.
+// Book: open the airline's own website.
 function go(item, sameWindow) {
   if (!item || item.price == null) return;
-  const req = item.book_req;
-  if (req && req.url) {
-    const f = document.createElement("form");
-    f.method = "POST"; f.action = req.url; f.target = sameWindow ? "_self" : "_blank";
-    new URLSearchParams(req.post_data || "").forEach((v, k) => {
-      const i = document.createElement("input"); i.type = "hidden"; i.name = k; i.value = v; f.appendChild(i);
-    });
-    document.body.appendChild(f); f.submit(); f.remove();
-    return;
-  }
-  const url = item.book || item.link || ("https://www.google.com/travel/flights?q=" +
-    encodeURIComponent(item.cabin + " flights from " + data.home + " to " + item.code +
-      (item.out ? " on " + item.out + " returning " + item.ret : "")));
-  if (sameWindow) location.href = url; else window.open(url, "_blank");
+  if (!item.book) return;
+  if (sameWindow) location.href = item.book; else window.open(item.book, "_blank");
 }
 
 // Phone alert taps arrive as #b-... : go straight to that booking.
