@@ -7,28 +7,17 @@
   "board": [
     {
       "airlines": "United",
+      "book": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhqCARIKMjAyNy0wMS0wNCIfCgNERlcSCjIwMjctMDEtMDQaA1NGTyoCVUEyAzc5MCIfCgNTRk8SCjIwMjctMDEtMDQaA05SVCoCVUEyAzgzNyIeCgNOUlQSCjIwMjctMDEtMDUaA0NFQioCVUEyAjMyKAJqBwgBEgNERldyBwgBEgNDRUIagQESCjIwMjctMDEtMTgiHgoDQ0VCEgoyMDI3LTAxLTE4GgNOUlQqAlVBMgIzMyIdCgNOUlQSCjIwMjctMDEtMTgaA0lBSCoCVUEyATYiIAoDSUFIEgoyMDI3LTAxLTE4GgNERlcqAlVBMgQxNTk3KAJqBwgBEgNDRUJyBwgBEgNERldAAUgCcAGYAQE&tfu=EgIIAQ",
+      "book_req": {
+        "post_data": "u=ABtZKS6STWZgBW5HAPsh33MYAIWCQTahhyKSP5Jec7Sv2pp4vJziWc-JqJ0VJWNPBZPnYGDgnL-nmjSxafPAFPz01zPZXCLjstA9rexsn91C_z_nASkbtZXZqvJ9LnEuXpZXlziG28mDlI9FUsztOIPrmkQWPcw8sLW_vw-BX1sbSDvjByY_UfaFzBDGdgc9UGZU-_SVYwzMzB5cZFvFNYcx8y9IopRUPZHjECl8C97P_C91sJVhA9IhMKpNTYDburzohEJ2bITbSzXBv7k51lsW70YVlEfG6QGeh9thmsPvHmaMdolt-3dw5pEhHy0-QDTc0OpuhnrBisjiWsvGgUXSLHkvNQWPEFGW2t0hiaVTp7l2T4__fs3Hg4tfz4FoTP9Fd8pMgv2Fvqkd9ftGK5Km3B4hzset4OlsZuyfyZoV8GKR3YpC4LSktaa10eo2WGc-zP3JMv0XwsCW4beHXvjspepfucFINFhYQQjwoz6mNbrfV6Pbt5fVPpkOwSoBQPuhWcBl-zBvr1wgRj_Wx3yRp-nirqqXJoeVpHraMW0kdjPYxlJmbxNKX9Q8j9ZQssVV-EtCVl1y2Pr50Eip7ZAAsdbq2Vt3JViHjoxo4BnXwWmlq1f6LpwTy8FFQt6MovRovISwgD9p8GwIa_dUkXQzYU8SupQAlP6xy9gWUWoEygBD9AYwBZQPqZFXoUvLDie9ueUddimm82EOxKULnsvVeuZxe7k0qRV31ylq8HYXygxrm8p61SA7hihOtvG8xNKHGr6aSmbCreyNmlI273WSfwuUt2ASJ_onunS6dKMvEmL71vNTkcScoXtNNhwH9qFOgOw5uDU3UrF8A4MyR3LzpEl9qIOLg8NVaus8t1ANHneCSb8M2OiUjZaI97YWPLu1ePKUvDgvvSZDxtKItejQY2Exq_W9MNFyR-xqJMl-EFT3T5_siQcuU_V-NfhtPuZ-vE7gNC7a137vot1k34ERtwtHBtioEzfd8hBQeWogmr-bC2N7rwAgA31_muYpgJH_oA20MCYIQP5ijV4gplorZFlfVZhEodrWKvx2o8aSf8if2a1b215PWV5yj5O4TwMxh0U7BiWIFZAuO7MKP-c7Wwx3ANcUv6qJqgG0lfvemQ3_ZjZw4BCWlobnCo2orT0SQSz_RgFiGZAzz1X5jAlFCRi7WnJ0jlJl0ImBxfNoonvjzTl3_cCwwAlM73-AM1GOkosMs_oDJBZ2OtLluAoWXYSUPLEAZLMZVrj3c_N-cokyjyagKM-XvZFXHjTOs1kZfVzqj5HLcafMawe-a5_e6AR2ikzR8iUFUEwx1Tpb0pllaBcy24misGoYw-XKXU-y9uscIcOxrU36sm0qYpTSR97t7mxeyAut6g-wCagWKjDpL2qzxH-LuCc0VSVfgMGv6nNj-KJWAiv4eOfpNGT9jLSUpLyyjWwpLywHVhrOcOaMmAyUpF4qm5dFWiGpblP7uuIrt6h67tQoGCI1szU_LejFkFF8ODCsgOhGg1HJ6Y5wvoT0rf6oqAuXzEqQvIicMsWskmmmURwLVknoDaeN-bc2CR3zqjj5uQDkaTRPBE5si7nNPajlTMhY7fhYhR7VlbLTkU3N04_Uy1Cf3aEHVPgM07wPo3d-kqSTJj8c2gTEw-FVWN89CzjzWrL2jWaHdh979H5DvVDoO9P3ukVazpkdUVS8FUr87z4GWEOSH0-5rBzG1ktZAhwR0CRO4wYrpkOnUDCKsPunGRMl7aI-bKhBDTUxb6AwSqUwDjibLWeupSRpoRo98CZqgkpPBxzB1d6iCQ-1cAnOVOpXy2PORYMCo-PAkDjdQEHwnorDSEGov5GKKQHCt965bYxTLqXFFbF4VPliECx-Q8PS6Rp0dWim5KTRKZUgLtJkdGN7DXNdAU0QWWdUKVE4t0OW9OanoCQLdypmO7i_oEXzodEXeeghOEM9lTxwK65eeqB86yEjpIXOr49pDEAlQDj-1db6o72CsZ5_Zfde0PCP2ai65B9gt7wkB8aO_6_-mmQyCNklhi0dFS8bN2MPDf3MGHo8U7aHnE5cUOMc9qH01ZEQ5jLS52itJm9_zfjDk_E_Gs6Ql4LJbzN-a6YTukdenNHMHgqJco3Mxk5-gBww5W1J3L3mrj63sT0Kz53QZuKPnlJsksfmxcXVK8v4oyEGdes72JuC-zpu3JKiYjAsiCYZNVklcH2QTUFkpKLtM8WudzVpM2WpmB1RgmHgC3A-a-8n0bjaF9uV8z-OqZCLccpAZeKMiTHuu3So6hLgsDT_d6RdqL9tjo5UvnD4wavzcewBnyNCeDFgthupjFR2ONHwTxrC_efm1F2zr6BOf9dhTdh6Ykjl_9sXUTNa_D3Tv8Di2KQyTBIOGwsJ8GDlPrdmg_yi-KtQk_QhebO7bLQl3CJ0a8Y6-6hdooJmDAOMfAhE5NbMundOpNmzinoXIsnnBvN7Nn0jRsoBwW1BKlF_Y_ILYosEGiVKAuNmVX-An8vAR28-iGMOBJec61PYk_7-VU3P2qnDJMRAMuHeLsSfNtcemQoBP-hKeOlLrvxicZlb27MBTMzmMQJiNPkV2It2Yi9GR468227wZb8Wo5mVzZC-2W00u-JVDXkKHZSZhN49satPvT7POvvqf55MX22wi2LiWNBY4GafHDwXrsBE17dc3rrhdKn0Xvh0PHtZMbG8hfs8n2nsqWBi7VkVG1DP_8YopjZfffsO9lo07wsxaBldhtOVV50lSS6Pzm1u1I_CVz-5wwlGjEQNZtwBrjuWoqIcnffr5keP2JGP_jPegYKxQC199VxzTO-uvJNAd76R-LIjcdr06aZhtd4OCKrFUlPAAOH0bnSKRWjOnj76zUc40ZcyzyVQYlMDpAfKjYAZTQfCyoj2axvvPEYAjgUF_FEkoroyysvxNX4X_iBluXkIRO1_ES-hEWACPwWMtkHID54O6c4FXQBJjWO8CyrxJmoOM7MHvtZgKEDZ-hZb1cxmijVqoj9ehX7gwZqwu_NGpRF5CkQFfVPnWZ5_WHOlVLgUZKrGDoaaVfLttslDQNyrg8IpGGRXXCVO9nnbth9gmdotdiPy70lJwg8-Vh5cKFNVUVC1NnMMZuf-BHY24p3M-AiYyqMIA-iobqJPFgeELxkMDHLBy9Kqv5A4669250GwP83EzC3CAh5GrOjkbBLlCgQIKKxATFoObn6FCkm02SD3VzPVwby7HoiS9HiijvcXDEFtXoFmjTFmPCDKpAWC7Ya8HylBjD8KtMgkeWCKeW5k3djXimi51JmtAYct0fh0SHZB6xvWPSejfq17u911lIRBfRJ4nGRBqZzQpJay45JHpvc9lSc2o73dabF3IOTNIYNoOAcRSOr1jtdBvlD1mRqJs_DTvwr39nZgf7jZ7QaKRNyBgD8CWSSLss7S4dKpl0STYWExP9dpHMoeDSdATrfw7qr02wo2AnJT0maGQza35587VzmvAjcNtPGL1_TXeQI8L1SrWre3rh0C3KJyBPgCXrub2Wswz5rxhHdQm27X9sHbP1w450KW5CmuJf5pdU6z5Dy98mXKd8D15FsF730oyZLRTkBoPTb90qZ_tVRFGjBi_of9m_uYueuB2TS-vr6y-RLgp2GJpA5q8X8G5q6qTK_4c9IaiLv9PURh9am2YLZPWndqVCnmwLwdtWQnN3fmvLiy0aGfu81PEDefA9IitC4lQvszAJZ0y-PfrD-FHbwQWxTjYcuJtE0ncyaWHyN72NivzGNiWOW9m-ao1Edx6e2E00fG1eBPKt4YgjyRoDIV8OuM5GXxYtgVoxE4qia3DVeJlb2JdbBl94V9FMW9qUFWotqPeQWsR90k95a9hjuxavobaxWEvPV7QU-U7L7mTUwNnbmG0XHUXtUERXlhkOtDzK-hVVPiBAFpDZ0hCj9XmAvfI2ZdJUxls4MDrYpeVG-ihJzwftKr2Z1YtibjzDH715hRSSrR-fRNNFz4-pi6-TX55RB40OAVor8AZm2xwhKvsQcs--NA_3SLbp7xZL0MZSuBawBxpMZqe5BBgG8dGj4nUvC9OTIx3tJMN29Dg7yr_0tCq5vLM5mnQdlYWG-M7C2HogBNWI_KNSc7HoQChFxcEPKzIrx_bxv97gArQG3e9fn7qAb9PgecJVAhoQ3k7VTZEnFTU5PkjKjSKnfyJ_DWJurIdyBZoxZkXcO5nX5YxHDNr4jXZt5uaq2zVyB2YAMHmDHd4NmW8TwHy5iOgK_6-3ezobcIcLBqqsO4O8leiZWlKq_WBIdW8aN3-mO6df5GHoHXKT0E5cmt623E9xFS2flGgIpHShsDL6BOhx1pzha-YI7eyZu--WMl-OyejbB7LzqZfN2M4RFAbYh2Fm64jND4eYEIZMkxVEhGwWpizHBYlLM-6_218QYv3HgdvrV3ZRGvBqUOq38TZK0P8dZvMSlT2uhEAz0MJAvlEOWO0zQQbkOoo8Tgx_BHB6QaihzGvNpQ-moxZD4RFeBqvO7xoZMa8ndGT2tCFyT22zxWPWFspRTrMohotTDxWRq6awp1X7Akb1rERkbEsNX2zAmDVBF8WAnpR2GvVygaJinMKu5vtSI_pM-ZPeRU1bCe_6JXsEzcBehvTuLBj0QhlwGaX4Od12hpgAapnOC10hwCO8Gzo_LB_XVHGuIREjcQBuD4xssPYgtlQgdL_jjMANH14FKDCm34lzsJmXniCXcIqEKdo9p0TMBXf-ntpuVOW3WJ_09U0MEQSXSGHP6Caq_1M1DJua3lnpQi5hIACJtUcbwOIU8wLcCtCyF3nLZpVXd27UQvr30OiFhi3fiWwY8_tVY2gxZlixfdJo5RdkSPFJ3aJGgO2evr52sgJnYmnfTD7TSU4WrYYMa51xbRQMK9psIyq-mzf4yuWozAQY3cyi8mbfaBMhC4rqLA2irbfLnFmDWOA4jO21xG9dnmrnWA7e4oDiJXkw0Jd3sVlbvAnoOLTz3Dlo2f6QBwCpmhkSv_NjAu-bFWoJ-INo0xCVsoTk5oW4Z-6YNPX3wuJGk51mMTmTKiWsvz6hxUGUSygySKiC4-DMVTSSw2xFHufWMUutUjko3yl3XKE1SpQoMB3cW1_p4YgxrcJpG42mKx4kiLP6WNvffcTmr6EQ-qBiA35VH8a5UNLdZAMEU5bfKTuNB4kNJsMzJsuUFPmTDKCluYBI6j7Uzn46ovcsFF2XfN3LJ7Lf1veJ0o0RflhiATazo6UHwPepRdBV5K2d5_l0RAIkJyZPqh924wxsh98liTDryEM03g0t_WbM2unhh7B9ZF_ARz7khvU-2Ue3axI8_OE1IJw4spwV13RawYSRS-_sJdTyDYnwJlNhsfF3o88fdYTziRcA1s1hwif7ilWNaibWV2-C2LF1GQIxaMWbmPy4oZ9LDcWKWnwO63qw4Md6n3sLLO0nxc414xyu5HFkTE6sz_d93q9U7zCZD3tXGHOlNAloxB_a1Mb7hZfQ2wAeDhEW4-iPYdW2iYHpCov-ekRLif0wkF8d06aCxIURCngPLJ69QGKKWRO0e5r9xgEJEIFP0ujDT2ymTpSu2ioTc9MFrBwkkRTA6pWcbjaMHqw0wLSvwmh6PwZsk0tZWQcdmNlod4ZHUF9RR6QkA5DN8Ee8SPX3xgbnbL8vTMjAsTNmsoUfUAg6Yu7sqEIyzmtOtjP_3JNyofb6fm_RkprNitvXEH5N7xDvIkD1ulL0ecu-WSDb8_OwGC5OClaFU3op7q09PMiE1vlAcjOHhIMyO0XSAQTu44iyja2MEAYT-QVWOdpRVjEHhPkXeEPLTx_XMjc-5c4ChWiPwrEGU5enwCg6C2nQuvdCRf3bFSTyM1Et3yDCM5h4w-CEg8Ax1iQG8Y-Ww0GKMc4zAP9QgEMG6o6TlUDWQDiGj9hHPGLvdxhE0sxNy4F6rKsDSgW7LBUVYhjZOSH5-3cAUpnUzJ9JXZTo2UVPYMQclXIF2j7VgekFrj6g8rIfc_TKa6uJeORg3jCUGwtPX98GzVM8Td8tkrQaoOYJ7saDPGnK1-dJkEVr8YQSr1Dr4NcoNifv8L6xYOV0vtnZLaS1I4b78LttU5g6qbMNDB_5A4XoEHZAxvCR2t4UTfCq6ij0Q0BK3cUKQ55DXb2s2Q7Y-QDMgPKXeBIpvU3ml55-obmnlSx2Jfq3C1vekhjFCpKTwIaV2MQSf0cTc9GPISb9m2uTLInNPucvWavKP58j1in5QgOrmdGY9goUz1FdNkLxSqu9vnNpA1n4BSSOYzD4f5coa2z0v4fBRMI5Fjx4zC221gYMo0cVCiqs5dJx16ZtXs3Dq6Dtr6C6xgD9Qig0ayLmzITWls0yi4ctR1IYII9Wn5kNaiCyK6XZSMbJy8wmfu5UTt62tLC6Oc27CbLJg4GGa29_tZbxIZ1U0xZ7tw15lXh7dL-sMt8G6U1YhsnZZoXHSbyvtEScUDxTbv4kULvRsEb2PP0iVCc_OMGKs2HtW07pXk7HUX9kBzp16FgeLfFc5sZqZ-1dDji4Lh31HDNQEWZpeuVADk08KgakjmGLrba36qUye7dICHaymJK_GEwXdAlYdFAFMgn8xwtp5MdqKVA1HmnjlpodX5VoK8g4biDrDEYpR6QuyfFb6mx8Z0B6xDFqn09p71MBTdh6Jlz90RddWJmffd2hO9A8CEYg8W1zUj53EEOXhGYEeuPoEf0wAcqkZ9tDsezTAjAR1y4WU7xPEw5Q3rbNPfGMiyblJ2xlLmvDTD89IrOR8tyHGQHBEGDHeNZYR_iFbYIW51FYxWDc0t_HgNArAoIiZjS5T2evjl-geKbR1ValF3QpwtF0w_PfMKQ88041Sh2S0vYNd47seps1gJIJM7K8aNbpNRN0ROMf559ie11royZlQBEqEc__OyYpDBUvDz6h8Sp2tKzt5EkWaBoMaCBUPQwXT8lxe1xP9V98VQwDR-wJ0cHApFq8B6Vd8VBgJxVJkne4w0kkmkQI-dWXqu8d0VOGBW5e3omnCn3EluknAJveORKPt5qRXQNlePdUBdZKdAiEbZjdwhTJ7ZS6UCMWMBx4VExZLaIBaRhgPV1hZKgdCerogxMZa41hW4e7Y8FqyswGea23FWKJe45qyKtHbMYUrDg5pvRu9EPVIGnEwoQUo_zsO-s9QRdo5xqyenN6NzTii3H81edTz-NbGt2Lfxm9CsmFBa1OoQC25GQ7gDIo18ZY0ljInc60x3VccUIhxcI77nnjVA50ZqEXF-my3wJWxKL9XSP3hyziMBOem8BN-GDrntNZSuAm8IuosQHJ2c1OrZrhyExmgGUa-csFOFduyjYApoTiogzkrtx5SV2jugRIBOTHr3f6U0OKqQUHdvpFnhzQlsL5hMxUztOIWoNQkoFx2JkdA3Mlod0dyqD9oo2UescbGBRYL9NXNP3qhFwZBAU_wYMBa734U_zGkXyzPvD9G5Gs-jCNHzhDCZyAg-fslUb9e9bxGWzbtWkk-2fdE9ZKAzv-zjAx7w_eZa5loPT6dRschHwe_4wtMPSBGCkLbQPkPPCdUx9N0qOJrrRAbh-s0PCpXnlA4_55q4ZL6NZ_g9WobnC1wWdd0ELQPWi9jAabjs2OmZodI8S8NG8nMT8uIYPLhni7c3lZE-LNLrvf8RUvcPmiC5ItVcwiSLM3kNUpVPfc4JKTFwjzU0kbpgpL0ODKhDqJk9IuzgiwlGM8Ozd7CIQZjvxY8F3xTy46D2eR0nDnsbxRX0PHppPViVlBhQMyaZl1YjdUwalwIQwUkAaDIR21U07y9C3Wal32gdXYrgvbAYgNDgiIhtg6Ve5_Z8A5krOlbDdPsMJKXvWk-ZfjzRz3e5BmkA4xg0Ljy-gU5HgnYelamB1cIpRtLFKS6zt9lgnH1xQX8udf8EfPV5JxUW3dtR7l9V2dB3Hp_up5-rjYRPUUhWFqiq4JWZsX3LvKN00GPsSL1I4UTg0ED1aRiodXwiLLUtE-qVB9PFLGd8XTIlrXObYAGTcctz5x61UWnFvI4ct4zam58yUmXdvSwLyYbdyuxg8ZO41FShlkReRNjOu_SGoipT7cdlhiKEIpIL1Mret_zEqAdwCfFV1RYlH7LhH7eDyYljttke577TBFEhFL6xZsiCjOG8vx5T-SOv1Cd1UZUwAvp_776e1wxDXEaXLWNmM332_vrjXL_WKtXqGFD8KpwnwJk5Iyu8Mya_aIwqBnx3jLVuEnXjYsLSpNZGGu-AuuFXmXISr8nec3o0_pZwg_0jA95FXB9CSEXtv48sTuDFWrjnc8iuCb9vFBaXZZjn4ZyCfS2GAC-1NtUOc9LCwnVBdfpMZk0xpgRP3l-xGnDqaGd_63cUTLfbpP1GFePR_PXWNdBsvHMFxI3ft6K6YV-Vg2Go51hxWrwpWk3Y3NXi3fCMNNCH1o2dyD60Gj5NFXEjYxQ8U--osUiikhJnnyPs9zqJdmjTUYmpYvB-Qd2BGEIaKQALoyw3s56YvwCU_Ih2YIF1ECD9SEvxBEGyTQiw3ae5MLMx0A7lQBEkSAPifaomoPBTJKDnWyTcrig8j8F5XXK1fXD60_4Yr14lVNHwr10kNTkFCGfWhPVT_n7U0z6-wBv9tLq41h3mXjoaRn25jeUqVwlLB8yalCENd2Z_cQ2O_TcADMzRMQsKHW7cVa__znQsvvJRicABEDaRUgWpMG4ejoZKIwY64EUgtC9CHfdX9WZJzVTtjRWxutCT5qqGOIUV_4XIVIFLzp_VdAOUshGa_6r08KpibCRDe8h1ZgIhf5a5tud4AVXbr8_JzcLdpYisW2YbCKbB2A5SwpBY_6WCv7uF0nNa9Z2WdhsEKR6YZBRizQnqwKm8YrFA3douZ6RRsOTPuQkapVoqGRPVwds8j0hPdPZIPGVe6iqtbMz0ddIunKo5_7RK5X86Eg6lXbh01ycmWMmq6mXawNcdZ6mNugzjM7SRcVml_pCXwWTBgLOIC7IkM0GjnDANOCx1M-WNEaxRcnfuM2g7V5N3Hf20kLaqqwn5vcT4BI6p6CkVYtil6VI77t0-Nr30dLlUio5TBQdSYwHRRALFJsJFZUVWrQhOBH1QuG9SKIbOlDtDeyaJm7OcT67GI1VdRyklsPDZw4vMiXao_LAEN1fScupcBMASA0DooKts8gzlW4e0MiWYOCAVmo9YukrDQan4cSzAAO-06l_FtTMIggZpbLmqGbxOuKyEnJzdSLvZntDQf4HES81spAhC_xrnxLaB2DAk9osY7YW4IH_Q94jvuAv1X0GsA0DG9x8d2kDrIYI-iTf-knM31uinHMyAAAG0PG-_dLrzi82bcwIc5NeKHnJ2v273yqigbeSn1lOuzM0H50rEfR-uy3MZ50Qz0Om8-1nsmj2C0z9KXKNHETnr3-2kO-O8wOJSq80htSPwV9z33SD50ORLbJqhvita10ttEHtaqrOEzIgshgDUZcP2CN-SKse_HEE_GFpsmQkpw0bDsnqeESzWH99-Qk8ZT2KooxnkF8f-Ii0-xRCKk7XzJa8bzrg8OxEjz9149NILbotg4MYQAU_E5v8HnWPKzzJO2ef4q1ftHYxkG1KZAmKXVwC4wlYisNzv30cn4dFtlVj9xfkqaa2N7sfFjL17ovtLwQrF8BAAPcavFs7K9jgZRDh-75emjGIat0zG_e6q62H11Zww6v2a9s5AQz5_xtkFIUD6KDenKt8LPWlR9ixFmdBg3_FdNpHuErp5gqpoqPbfSgt0TY0lveXcudfR1CLNA4qz5ndLK-u3dgfI1R8-fPxHJLHK_tG75Jsgq_v9DB5m_LxvGwV9h7Xrt336dZs8ckI75w2GOxPNquA3T3gD0i9RP5L7y3WOLl5SnmCUb4Lfly4wrXIn3PrbZG1G9cx4WFvk3O5GqMDdg5R72URp0x69G-48C7w5DEMsxMEX1KFSlhr0FLwXbsf2qC-w_5qEKy0PIK0nUE-TxWCvi4GAqGhSUrypDpJ5WeOSm9V6ujZoew5-orxxNluMtiVNxBl7bn8ntkj-IrcwrsqfEnnVO3sNN3FOU8ohErXLRHDJLmlXsgx1V5q3iZYDSsGJylC5zu8oz-TzAeq8z-G-5N4I-QmSVdkHWIqbmq5Uh3OGpx9XnzYodZ6UjoxliVuTXmMWwsKVf5Kr7a9mFouIfW80Mek8l4fiv5sV7Uz_oOouIWgILJ3ZmoEerHo6mbFN0iwOpFSwmXpRLF4zHOX_6JMsAmCPgeogWDSlP7STYahTYXEjqllHnG-dLIjOaPiZFesUPdUbedv6eNZcrTDJKgaR26ezWCbeFAwvsr0pw9MFESGZwdsfRp8UShsZvI_LYNVZKADvqH4R8vPYEq-ch-zdxSJK1wYfpzs7GW7hOgxcjxlX8ibIROvGJ6lCOfew4D4rmxZVJBKHZYlnnIPvHl9KVjEExCt7tuEz9zbdE0U_6UeZWV-nQ_pA94qQwhNmxYMIbFsgWAoh6elp2wTrlR7Z7Iw5An17gDRrkLgIuEHxQa-DXyIevtFE_K3S3aFb4uYQiXMvnAaS_Fip7BSfs02IDpZTNCQ_zrsKCg7eZ71aaXE7u1V9kfM-9ORu1UKQPYcbn0Hfdj_WsBP1m32ZM_Ea5rdatDqrOmXGr1sbxzVyWh0zRLxAU4XDx074nPwCnAJKW5gzTeBA2nxu50ihfDi-h-0w_wL5sbd-7GFTOatWrFmwFUIXAtfrsslltp9D5CeRBZTqKDSEkQ5dvaHuEvOfYg0gg3vKfes0Nf-aMla8VShEQGzbzGR2tA120ds78nEA_T07QnC4EXArhBGX_FVNtA8c-4-Sccuslo3GUBEfGIw4Gx5eC-Npf36KSGR6h2plp39wiksIfiaywDuM_RtTcCvXQSTwI9VI4d9I7K6Cipo_fvv1dh8I6dLfoUNgDkZk-IaUS6CiEuvEPrXSQ1_HmZBvL47yU-zzmnbAzEJLPQBQ43Uwh2QAc6TRYRX071tYBKLcyHkHS7Tb4pM2wVN2cSQLZg6Zg4LLiUHlZuGPALi-AGzylkK-l45_d_TaEYycpzgkK2ABKeN29bMufjEC0wuVjUhFV3pa-T770O13D-ekwiDCRdHWaDV0n1MJVTcpaPGlJBpBVGT9E1QMYFVGJ-dexMLWRY5chVJzTBPRYYoXV-TSEKvN6pI1SBf9d_cK6fMkRZzWUmQ3wY7OnuRiq3wbHNdIrpBPsF3kUbTzYU1ujVdl4-TpRaaMBaUN4B8p4jkvZqBV3bc4KpcO3_EFfzkH5WH---1jR5kiiuNxu4EH5nz606n5pwx__5lVCVPvo-moMakN2jjre-CtFGIvbtSWaCI_HYorTLBTFJ_J3c8nYzHAIoG0A0XSil1vnEcswBxzCAGI-1YfHX6D3DkDVdYfTw3ayAH6c303qepgMEpTMAKqkyeb1msrVRdPiyX_nTVYWHBanzuM3d3r6PL3A7WtObMJOhCEAv92E3tXRZf-1bvoD7E4-b_5zkERHGBQoZpkVE3HhiMCPXI4A1sAlSRTGWnT81vn2oL-D0_sYdgoxACdIsxD5awh6ekR6KhAQhtwr7_SOyxEttnGzNBF7T2wAmFAsGMiAhxG48CVWB5P_70unf0DjY5mXAFfc2Fla1qW4b2OFae_t62Myp5Wo0aOZ9unEz8S-amHTddbxI0soBlY7mjIIedHAOufql7-yy9HrCbVGGI2d6XxQpsk1ZqR3UbFEndh0QYD4Czak7lxKU0ZWKvwaX8eGLsXfwPOx5-IgpMWFcV8rhM1wqqnRJDEUk6g5l9RfJw1pZ7FoD31TNOMmhyW9Ndcn_4CbhU4OCNyTvmA3SCpkmuCAaIX4aUDW4FYyWw",
+        "url": "https://www.google.com/travel/clk/f"
+      },
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
-      "city": "Taipei",
-      "code": "TPE",
-      "eva": false,
-      "note": "Sold directly by United",
-      "out": "2027-01-12",
-      "out_route": "1 stop (SFO 3h23m)",
-      "price": 1670,
-      "ret": "2027-01-26",
-      "ret_route": "1 stop (SFO 3h45m)",
-      "seller": "United",
-      "status": "direct",
-      "window": "Next 30 days"
-    },
-    {
-      "airlines": "United",
-      "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Cebu",
       "code": "CEB",
       "eva": false,
+      "id": "b-ceb-next30days-premium_economy",
       "note": "Sold directly by United",
       "out": "2027-01-04",
       "out_route": "2 stops (SFO 1h30m, NRT 2h40m)",
@@ -41,31 +30,31 @@
     },
     {
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Cebu",
       "code": "CEB",
       "note": "Google price, not yet confirmed airline-direct",
-      "out": "2027-07-29",
-      "price": 1973,
-      "ret": "2027-08-12",
+      "out": "2027-07-07",
+      "price": 2096,
+      "ret": "2027-07-21",
       "status": "screen",
       "window": "July 2027"
     },
     {
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Taipei",
       "code": "TPE",
-      "note": "Google price, not yet confirmed airline-direct",
+      "note": "Skipped: only sold by resellers or as split tickets",
       "out": "2027-07-31",
       "price": 2275,
       "ret": "2027-08-14",
-      "status": "screen",
+      "status": "skipped",
       "window": "July 2027"
     },
     {
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "Google price, not yet confirmed airline-direct",
@@ -77,7 +66,7 @@
     },
     {
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "Google price, not yet confirmed airline-direct",
@@ -169,35 +158,8 @@
       "window": "Christmas 2027"
     },
     {
-      "cabin": "Business",
-      "checked": "2026-12-12T06:35+00:00",
-      "city": "Shanghai",
-      "code": "PVG",
-      "note": "No fares listed yet",
-      "status": "none",
-      "window": "Christmas 2027"
-    },
-    {
-      "cabin": "Business",
-      "checked": "2026-12-12T06:35+00:00",
-      "city": "Taipei",
-      "code": "TPE",
-      "note": "No fares listed yet",
-      "status": "none",
-      "window": "Christmas 2027"
-    },
-    {
       "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
-      "city": "Taipei",
-      "code": "TPE",
-      "note": "No fares listed yet",
-      "status": "none",
-      "window": "Christmas 2027"
-    },
-    {
-      "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "checked": "2026-12-16T04:16+00:00",
       "city": "Cebu",
       "code": "CEB",
       "note": "No fares listed yet",
@@ -205,13 +167,49 @@
       "window": "Christmas 2027"
     },
     {
-      "cabin": "Premium Economy",
-      "checked": "2026-12-14T04:25+00:00",
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
       "city": "Shanghai",
       "code": "PVG",
       "note": "No fares listed yet",
       "status": "none",
       "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-16T04:16+00:00",
+      "city": "Shanghai",
+      "code": "PVG",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Business",
+      "checked": "2026-12-12T06:35+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-16T04:16+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Christmas 2027"
+    },
+    {
+      "cabin": "Premium Economy",
+      "checked": "2026-12-16T04:16+00:00",
+      "city": "Taipei",
+      "code": "TPE",
+      "note": "No fares listed yet",
+      "status": "none",
+      "window": "Next 30 days"
     }
   ],
   "cabin_checked": "Premium Economy",
@@ -258,7 +256,7 @@
     }
   ],
   "home": "DFW",
-  "last_run": "2026-12-14T04:25+00:00",
+  "last_run": "2026-12-16T04:16+00:00",
   "rules": {
     "long_layover_ok_if_price_under": 800,
     "max_stops": 2,
