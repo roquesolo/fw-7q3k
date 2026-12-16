@@ -60,7 +60,7 @@ def serpapi(params, api_key):
     return data
 
 
-def notify(topic, title, message, priority=3, tags=""):
+def notify(topic, title, message, priority=3, tags="", click=""):
     if not topic:
         print(f"[no NTFY_TOPIC set] {title}\n{message}")
         return
@@ -70,6 +70,8 @@ def notify(topic, title, message, priority=3, tags=""):
         method="POST",
         headers={"Title": title, "Priority": str(priority), "Tags": tags},
     )
+    if click:
+        req.add_header("Click", click)
     urllib.request.urlopen(req, timeout=30).read()
 
 
@@ -180,6 +182,7 @@ def verify_direct(home, code, cabin_code, out_d, ret_d, rules, api_key):
         "airlines": airlines,
         "out_route": out_route,
         "ret_route": ret_route,
+        "book_url": (booking.get("search_metadata") or {}).get("google_flights_url", ""),
         "is_eva": "EVA" in airlines.upper(),
     }, None
 
@@ -278,6 +281,7 @@ def main():
         state["board"][bkey].update(
             status="direct", price=info["price"], seller=info["seller"],
             airlines=info["airlines"], out_route=info["out_route"], ret_route=info["ret_route"],
+            book=info.get("book_url") or "",
             eva=info["is_eva"], note=f"Sold directly by {info['seller']}")
 
         price = info["price"]
@@ -300,6 +304,7 @@ def main():
         note = ("\nTaipei only - book Cebu/Shanghai separately from TPE." if code == "TPE" else "")
         link = "https://www.google.com/travel/flights?q=" + urllib.parse.quote(
             f"{cabin_name} flights from {home} to {code} on {out_d} returning {ret_d}")
+        link = info.get("book_url") or link
         msg = (f"{win_name}: ${price} round trip, {cabin_name}, one ticket\n"
                f"Sold directly by {info['seller']} (no reseller)\n"
                f"{info['airlines']}\n"
@@ -307,7 +312,7 @@ def main():
                f"Return ({ret_d}): {info['ret_route']}"
                f"{note}\n"
                f"Book on the airline's own site. Look it up: {link}")
-        notify(topic, title, msg, prio, tag + (",star" if info["is_eva"] else ""))
+        notify(topic, title, msg, prio, tag + (",star" if info["is_eva"] else ""), click=link)
         state["alerted"][key] = {"price": price, "tier": tier, "date": today.isoformat()}
         state["history"].insert(0, {"when": now_txt, "title": title, "level": tier,
                                     "price": price, "city": city, "window": win_name,
