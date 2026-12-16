@@ -70,7 +70,10 @@ def tier_for(price, alerts):
 
 
 def leg_ok(layover_hours, rules, price):
-    """layover_hours: list of layover lengths in hours for one direction."""
+    """layover_hours: list of layover lengths in hours for one direction.
+    None means the airline site didn't show it yet: can't judge, so allow it."""
+    if layover_hours is None:
+        return True
     lays = [float(h) for h in (layover_hours or [])]
     if len(lays) > rules["max_stops"]:
         return False
@@ -82,6 +85,8 @@ def leg_ok(layover_hours, rules, price):
 
 
 def stops_text(lays, airports=None):
+    if lays is None:
+        return "not checked yet"
     if not lays:
         return "nonstop"
     parts = []
