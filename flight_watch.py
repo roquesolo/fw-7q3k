@@ -29,6 +29,8 @@ STATE_FILE = os.path.join(HERE, "state.json")
 STATUS_FILE = os.path.join(HERE, "docs", "status.json")
 
 SERPAPI_URL = "https://serpapi.com/search.json"
+_repo = os.environ.get("GITHUB_REPOSITORY", "")
+APP_URL = (f"https://{_repo.split('/')[0]}.github.io/{_repo.split('/')[1]}/" if "/" in _repo else "")
 CABINS = {"premium_economy": "2", "business": "3", "first": "4"}
 CABIN_NAMES = {"premium_economy": "Premium Economy", "business": "Business", "first": "First Class"}
 
@@ -148,7 +150,7 @@ def airline_direct_price(booking):
         t = opt.get("together") or {}
         if t.get("airline") is True and t.get("price"):
             if best is None or t["price"] < best[0]:
-                best = (t["price"], t.get("book_with", "the airline"))
+                best = (t["price"], t.get("book_with", "the airline"), t.get("booking_request") or {})
     return best
 
 
@@ -183,6 +185,7 @@ def verify_direct(home, code, cabin_code, out_d, ret_d, rules, api_key):
         "out_route": out_route,
         "ret_route": ret_route,
         "book_url": (booking.get("search_metadata") or {}).get("google_flights_url", ""),
+        "book_req": direct[2] if direct[2].get("url") else None,
         "is_eva": "EVA" in airlines.upper(),
     }, None
 
@@ -281,7 +284,8 @@ def main():
         state["board"][bkey].update(
             status="direct", price=info["price"], seller=info["seller"],
             airlines=info["airlines"], out_route=info["out_route"], ret_route=info["ret_route"],
-            book=info.get("book_url") or "",
+            book=info.get("book_url") or "", book_req=info.get("book_req"),
+            id=f"b-{code}-{win_name}-{cabin}".replace(" ", "").lower(),
             eva=info["is_eva"], note=f"Sold directly by {info['seller']}")
 
         price = info["price"]
@@ -305,19 +309,22 @@ def main():
         link = "https://www.google.com/travel/flights?q=" + urllib.parse.quote(
             f"{cabin_name} flights from {home} to {code} on {out_d} returning {ret_d}")
         link = info.get("book_url") or link
+        bid = f"b-{code}-{win_name}-{cabin}".replace(" ", "").lower()
+        tap = (APP_URL + "#" + bid) if (APP_URL and info.get("book_req")) else link
         msg = (f"{win_name}: ${price} round trip, {cabin_name}, one ticket\n"
                f"Sold directly by {info['seller']} (no reseller)\n"
                f"{info['airlines']}\n"
                f"Going ({out_d}): {info['out_route']}\n"
                f"Return ({ret_d}): {info['ret_route']}"
                f"{note}\n"
-               f"Book on the airline's own site. Look it up: {link}")
-        notify(topic, title, msg, prio, tag + (",star" if info["is_eva"] else ""), click=link)
+               f"Tap to book directly with {info['seller']}.")
+        notify(topic, title, msg, prio, tag + (",star" if info["is_eva"] else ""), click=tap)
         state["alerted"][key] = {"price": price, "tier": tier, "date": today.isoformat()}
         state["history"].insert(0, {"when": now_txt, "title": title, "level": tier,
                                     "price": price, "city": city, "window": win_name,
                                     "cabin": cabin_name, "out": out_d, "ret": ret_d,
-                                    "airlines": info["airlines"], "link": link})
+                                    "airlines": info["airlines"], "link": link, "id": bid,
+                                    "seller": info["seller"], "book_req": info.get("book_req")})
         state["history"] = state["history"][:40]
         sent += 1
 
