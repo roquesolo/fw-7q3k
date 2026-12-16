@@ -46,6 +46,7 @@
          background: var(--line); color: var(--ink); margin-right: 4px; }
   .eva { background: #1f7a4d; color: #fff; }
   .direct { color: var(--green); font-weight: 600; }
+  .book { margin-top: 8px; font-weight: 700; color: var(--blue); }
   .empty { color: var(--muted); text-align: center; padding: 22px; }
   a { color: var(--blue); }
   .err { background: #fde8e6; color: #7a1d16; border-color: #f3c3be; }
@@ -97,12 +98,13 @@ function render() {
     ? `<div class="card err">${data.errors.length} search(es) failed on the last run. Check the Actions tab on GitHub.</div>` : "";
 
   const h = data.history || [];
-  $("history").innerHTML = h.length ? h.slice(0, 15).map(x => `
-    <div class="card t${x.level}" style="cursor:pointer" onclick="window.open('${esc(x.link)}','_blank')">
+  $("history").innerHTML = h.length ? h.slice(0, 15).map((x, i) => `
+    <div class="card t${x.level}" style="cursor:pointer" data-k="h${i}">
       <div class="row"><div class="title">${esc(x.city)} · ${esc(x.cabin)}</div><div class="price">${money(x.price)}</div></div>
       <div class="meta">${esc(x.window)} · ${niceDate(x.out)} → ${niceDate(x.ret)}</div>
       <div class="meta">${/EVA/i.test(x.airlines) ? '<span class="tag eva">EVA</span>' : ""}${esc(x.airlines)}</div>
-      <div class="meta">Alert sent ${when(x.when)} · tap to open</div>
+      <div class="meta">Alert sent ${when(x.when)}</div>
+      <div class="book">${x.book_req ? "Book with " + esc(x.seller || "the airline") + " →" : "Open this flight →"}</div>
     </div>`).join("") : `<div class="card empty">No alerts yet. When a deal hits your price lines, it shows up here and on your phone.</div>`;
 
   const windows = ["All", ...new Set((data.board || []).map(r => r.window))];
@@ -110,26 +112,62 @@ function render() {
   $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { tab = b.dataset.w; render(); });
 
   const rows = (data.board || []).filter(r => tab === "All" || r.window === tab);
-  $("board").innerHTML = rows.length ? rows.map(r => {
+  $("board").innerHTML = rows.length ? rows.map((r, i) => {
     const t = r.status === "direct" ? tier(r.price, a) : 0;
     const label = r.status === "direct" ? `<span class="direct">✓ Airline-direct</span> · ${esc(r.seller)}`
                 : r.status === "none" ? "No fares listed yet"
                 : r.status === "skipped" ? esc(r.note) : esc(r.note);
-    const L = r.book || ("https://www.google.com/travel/flights?q=" + encodeURIComponent(r.cabin + " flights from " + data.home + " to " + r.code + (r.out ? " on " + r.out + " returning " + r.ret : ""))); return `<div class="card t${t}" style="cursor:pointer" onclick="window.open('${esc(L)}','_blank')">
+    return `<div class="card t${t}" style="cursor:pointer" data-k="r${i}">
       <div class="row"><div class="title">${esc(r.city)} · ${esc(r.cabin)}</div>
         <div class="price">${r.price != null ? money(r.price) : "—"}</div></div>
       <div class="meta">${esc(r.window)}${r.out ? " · " + niceDate(r.out) + " → " + niceDate(r.ret) : ""}</div>
       ${r.airlines ? `<div class="meta">${r.eva ? '<span class="tag eva">EVA</span>' : ""}${esc(r.airlines)}</div>` : ""}
       ${r.out_route ? `<div class="meta">Going: ${esc(r.out_route)} · Return: ${esc(r.ret_route)}</div>` : ""}
       <div class="meta">${label} · checked ${when(r.checked)}</div>
+      ${r.price != null ? `<div class="book">${r.book_req ? "Book with " + esc(r.seller) + " →" : "Open this flight →"}</div>` : ""}
     </div>`; }).join("") : `<div class="card empty">Nothing checked yet. Run the watcher once on GitHub.</div>`;
+  document.querySelectorAll("[data-k]").forEach(el => el.onclick = () => {
+    const k = el.dataset.k, n = +k.slice(1);
+    go(k[0] === "h" ? h[n] : rows[n], false);
+  });
 }
+
+// Book: send the airline's own booking request (lands on the airline's site
+// with this flight picked); otherwise open the flight on Google Flights.
+function go(item, sameWindow) {
+  if (!item || item.price == null) return;
+  const req = item.book_req;
+  if (req && req.url) {
+    const f = document.createElement("form");
+    f.method = "POST"; f.action = req.url; f.target = sameWindow ? "_self" : "_blank";
+    new URLSearchParams(req.post_data || "").forEach((v, k) => {
+      const i = document.createElement("input"); i.type = "hidden"; i.name = k; i.value = v; f.appendChild(i);
+    });
+    document.body.appendChild(f); f.submit(); f.remove();
+    return;
+  }
+  const url = item.book || item.link || ("https://www.google.com/travel/flights?q=" +
+    encodeURIComponent(item.cabin + " flights from " + data.home + " to " + item.code +
+      (item.out ? " on " + item.out + " returning " + item.ret : "")));
+  if (sameWindow) location.href = url; else window.open(url, "_blank");
+}
+
+// Phone alert taps arrive as #b-... : go straight to that booking.
+let handledHash = "";
+function fromHash() {
+  const id = location.hash.slice(1);
+  if (!id.startsWith("b-") || id === handledHash || !data) return;
+  handledHash = id;
+  const item = (data.history || []).find(x => x.id === id) || (data.board || []).find(x => x.id === id);
+  if (item) { $("sub").textContent = "Opening your booking…"; go(item, true); }
+}
+window.addEventListener("hashchange", fromHash);
 
 async function load() {
   try {
     const r = await fetch("status.json?t=" + Date.now(), {cache: "no-store"});
     if (!r.ok) throw new Error(r.status);
-    data = await r.json(); render();
+    data = await r.json(); render(); fromHash();
   } catch (e) {
     $("sub").textContent = "No data yet. Run the watcher once on GitHub, then refresh.";
   }
