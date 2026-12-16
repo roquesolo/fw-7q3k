@@ -1,37 +1,31 @@
 name: Flight Watch
 
+# Runs whenever the airline-website check saves new prices
+# (docs/airline_prices.json). No Google, no timer here: the scheduled
+# Claude task on Roque's Mac does the airline searches.
 on:
-  schedule:
-    # Every other day at 7:17 AM Dallas time (13:17 UTC)
-    - cron: "17 13 */2 * *"
-  workflow_dispatch:
-    inputs:
-      cabin:
-        description: "Cabin to check (leave blank for the normal rotation)"
-        required: false
-        default: ""
-        type: choice
-        options: ["", "premium_economy", "business", "first"]
+  push:
+    paths:
+      - "docs/airline_prices.json"
+  workflow_dispatch: {}
 
 permissions:
-  contents: write   # so it can save alert memory and update your dashboard
+  contents: write   # so it can save alert memory and update the app
 
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Check fares
+      - name: Send alerts and update the app
         env:
-          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
-          FORCE_CABIN: ${{ github.event.inputs.cabin }}
         run: python flight_watch.py
-      - name: Save alert memory and dashboard data
+      - name: Save alert memory and app data
         if: always()
         run: |
           git config user.name "flight-watch"
