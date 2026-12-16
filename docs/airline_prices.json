@@ -1,0 +1,49 @@
+{
+  "checked_at": "2026-12-16T04:40+00:00",
+  "results": [
+    {
+      "airline": "EVA Air",
+      "to": "TPE",
+      "cabin": "Premium Economy",
+      "out": "2027-01-12",
+      "ret": "2027-01-27",
+      "price": 1665,
+      "currency": "USD",
+      "layovers_out_hours": [],
+      "flights": "BR 49 nonstop going",
+      "note": "1 seat left",
+      "book_url": "https://www.evaair.com/en-us/index.html"
+    },
+    {
+      "airline": "United",
+      "to": "TPE",
+      "cabin": "Premium Plus",
+      "out": "2027-01-12",
+      "ret": "2027-01-26",
+      "price": 2103,
+      "currency": "USD",
+      "layovers_out_hours": [
+        3.38
+      ],
+      "layover_airports_out": [
+        "SFO"
+      ],
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "flights": "1 stop in SFO going"
+    }
+  ],
+  "skipped": [
+    {
+      "airline": "Korean Air",
+      "reason": "Prestige from about $2,867, but the trips shown take 32+ hours via Seoul"
+    },
+    {
+      "airline": "Cathay Pacific",
+      "reason": "fare calendar only so far (Premium Economy from about $2,593)"
+    },
+    {
+      "airline": "Starlux",
+      "reason": "search not finished yet"
+    }
+  ]
+}
