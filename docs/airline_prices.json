@@ -1,26 +1,43 @@
 {
-  "checked_at": "2026-12-16T04:40+00:00",
+  "checked_at": "2026-12-19T20:58:00-06:00",
   "results": [
     {
       "airline": "EVA Air",
       "to": "TPE",
       "cabin": "Premium Economy",
-      "out": "2027-01-12",
-      "ret": "2027-01-27",
-      "price": 1665,
+      "out": "2027-01-17",
+      "ret": "2027-02-01",
+      "price": 1335,
       "currency": "USD",
       "layovers_out_hours": [],
-      "flights": "BR 49 nonstop going",
-      "note": "1 seat left",
-      "book_url": "https://www.evaair.com/en-us/index.html"
+      "layover_airports_out": [],
+      "flights": "BR 49",
+      "note": "Nonstop out; 15-day trip; return flight details not shown",
+      "book_url": "https://www.evaair.com/en-us/index.html",
+      "checked_at": "2026-12-19T20:44:00-06:00"
+    },
+    {
+      "airline": "EVA Air",
+      "to": "TPE",
+      "cabin": "Premium Economy",
+      "out": "2027-07-16",
+      "ret": "2027-07-30",
+      "price": 1240,
+      "currency": "USD",
+      "layovers_out_hours": [],
+      "layover_airports_out": [],
+      "flights": "BR 49",
+      "note": "Nonstop out; $1,200 if leaving Jul 19-22 with same Jul 30 return; return flight details not shown",
+      "book_url": "https://www.evaair.com/en-us/index.html",
+      "checked_at": "2026-12-19T20:45:00-06:00"
     },
     {
       "airline": "United",
       "to": "TPE",
       "cabin": "Premium Plus",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 2103,
+      "out": "2027-01-06",
+      "ret": "2027-01-20",
+      "price": 2215,
       "currency": "USD",
       "layovers_out_hours": [
         3.38
@@ -28,22 +45,190 @@
       "layover_airports_out": [
         "SFO"
       ],
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "flights": "1 stop in SFO going"
-    }
-  ],
-  "skipped": [
-    {
-      "airline": "Korean Air",
-      "reason": "Prestige from about $2,867, but the trips shown take 32+ hours via Seoul"
+      "flights": "UA 584 / UA 853",
+      "note": "Return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-01-06&r=2027-01-20&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:42:00-06:00"
     },
     {
-      "airline": "Cathay Pacific",
-      "reason": "fare calendar only so far (Premium Economy from about $2,593)"
+      "airline": "United",
+      "to": "TPE",
+      "cabin": "Premium Plus",
+      "out": "2027-07-08",
+      "ret": "2027-07-22",
+      "price": 3004,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.82
+      ],
+      "layover_airports_out": [
+        "SFO"
+      ],
+      "flights": "UA 1953 / UA 871",
+      "note": "Return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-07-08&r=2027-07-22&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:42:00-06:00"
+    },
+    {
+      "airline": "United",
+      "to": "PVG",
+      "cabin": "Premium Plus",
+      "out": "2026-12-27",
+      "ret": "2027-01-10",
+      "price": 4604,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.67
+      ],
+      "layover_airports_out": [
+        "SFO"
+      ],
+      "flights": "UA 415 / UA 857",
+      "note": "Return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2026-12-27&r=2027-01-10&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:43:00-06:00"
+    },
+    {
+      "airline": "United",
+      "to": "PVG",
+      "cabin": "Premium Plus",
+      "out": "2027-07-08",
+      "ret": "2027-07-22",
+      "price": 3614,
+      "currency": "USD",
+      "layovers_out_hours": [
+        2.62
+      ],
+      "layover_airports_out": [
+        "SFO"
+      ],
+      "flights": "UA 1840 / UA 857",
+      "note": "Return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2027-07-08&r=2027-07-22&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:43:00-06:00"
+    },
+    {
+      "airline": "United",
+      "to": "CEB",
+      "cabin": "Premium Plus",
+      "out": "2027-01-06",
+      "ret": "2027-01-20",
+      "price": 1970,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.65,
+        2.67
+      ],
+      "layover_airports_out": [
+        "SFO",
+        "NRT"
+      ],
+      "flights": "UA 790 / UA 837 / UA 32",
+      "note": "Premium Plus only on SFO-Tokyo leg; DFW-SFO and Tokyo-Cebu are Economy; return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-01-06&r=2027-01-20&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:41:00-06:00"
+    },
+    {
+      "airline": "United",
+      "to": "CEB",
+      "cabin": "Premium Plus",
+      "out": "2027-07-08",
+      "ret": "2027-07-22",
+      "price": 2096,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.45,
+        2.92
+      ],
+      "layover_airports_out": [
+        "SFO",
+        "NRT"
+      ],
+      "flights": "UA 1840 / UA 837 / UA 32",
+      "note": "Premium Plus only on the Pacific leg; return flight details not shown",
+      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-07-08&r=2027-07-22&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
+      "checked_at": "2026-12-19T20:42:00-06:00"
     },
     {
       "airline": "Starlux",
-      "reason": "search not finished yet"
+      "to": "TPE",
+      "cabin": "Premium Economy",
+      "out": "2027-01-15",
+      "ret": "2027-01-29",
+      "price": 2045.79,
+      "currency": "USD",
+      "layovers_out_hours": [
+        2.92
+      ],
+      "layover_airports_out": [
+        "ONT"
+      ],
+      "flights": "AA 1587 / JX 9",
+      "note": "DFW-ONT on American; return flight details not shown",
+      "book_url": "https://www.starlux-airlines.com/en-US",
+      "checked_at": "2026-12-19T20:49:00-06:00"
+    },
+    {
+      "airline": "Starlux",
+      "to": "TPE",
+      "cabin": "Premium Economy",
+      "out": "2027-07-20",
+      "ret": "2027-08-03",
+      "price": 2074.79,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.73
+      ],
+      "layover_airports_out": [
+        "SFO"
+      ],
+      "flights": "AA 2320 / JX 11",
+      "note": "DFW-SFO on American; return flight details not shown",
+      "book_url": "https://www.starlux-airlines.com/en-US",
+      "checked_at": "2026-12-19T20:51:00-06:00"
+    },
+    {
+      "airline": "Starlux",
+      "to": "CEB",
+      "cabin": "Premium Economy",
+      "out": "2027-01-15",
+      "ret": "2027-01-29",
+      "price": 2026.59,
+      "currency": "USD",
+      "layovers_out_hours": [
+        2.92,
+        11.17
+      ],
+      "layover_airports_out": [
+        "ONT",
+        "TPE"
+      ],
+      "flights": "AA 1587 / JX 9 / JX 783",
+      "note": "DFW-ONT on American; return flight details not shown",
+      "book_url": "https://www.starlux-airlines.com/en-US",
+      "checked_at": "2026-12-19T20:54:00-06:00"
+    },
+    {
+      "airline": "Starlux",
+      "to": "CEB",
+      "cabin": "Premium Economy",
+      "out": "2027-07-08",
+      "ret": "2027-07-22",
+      "price": 2108.59,
+      "currency": "USD",
+      "layovers_out_hours": [
+        1.73,
+        2.25
+      ],
+      "layover_airports_out": [
+        "SFO",
+        "TPE"
+      ],
+      "flights": "AA 2320 / JX 11 / JX 781",
+      "note": "DFW-SFO on American; return flight details not shown",
+      "book_url": "https://www.starlux-airlines.com/en-US",
+      "checked_at": "2026-12-19T20:56:00-06:00"
     }
-  ]
+  ],
+  "skipped": []
 }
