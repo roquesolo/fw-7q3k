@@ -1,1 +1,42 @@
-{"checked_at":"2026-12-20T19:50:00-06:00","results":[{"airline":"Korean Air","to":"TPE","cabin":"Prestige (Business) - Prestige Standard","out":"2027-01-11","ret":"2027-01-26","price":2897.89,"currency":"USD","layovers_out_hours":[3.5],"layover_airports_out":["ICN"],"layovers_ret_hours":[19.92],"layover_airports_ret":["ICN"],"flights":"KE5032 (AA) + KE5693 (China Airlines) / KE2030 + KE5031 (AA)","note":"Next 30 days window; 15-day trip (Jan 25 return was $3,803.89); 4 seats left outbound","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"TPE","cabin":"Prestige (Business) - Prestige Standard","out":"2027-07-13","ret":"2027-07-27","price":3147.89,"currency":"USD","layovers_out_hours":[3.42],"layover_airports_out":["ICN"],"layovers_ret_hours":[6.42],"layover_airports_ret":["ICN"],"flights":"KE032 + KE5693 (China Airlines) / KE5692 (China Airlines) + KE5031 (AA)","note":"July 2027 window; 4 seats left","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"TPE","cabin":"Prestige (Business) - Prestige Standard","out":"2027-12-02","ret":"2027-12-15","price":3147.89,"currency":"USD","layovers_out_hours":[20.25],"layover_airports_out":["ICN"],"layovers_ret_hours":[11.42],"layover_airports_ret":["ICN"],"flights":"KE032 + KE2027 / KE2030 + KE031","note":"Christmas 2027 window (bookable only to Dec 16, 2027); 13-day trip, no Prestige Standard seat on Dec 16 return","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"CEB","cabin":"Prestige (Business) - Prestige Standard","out":"2027-01-17","ret":"2027-01-27","price":2192.29,"currency":"USD","layovers_out_hours":[2.0],"layover_airports_out":["ICN"],"layovers_ret_hours":[13.25],"layover_airports_ret":["ICN"],"flights":"KE5032 (AA) + KE601 / KE602 + KE5031 (AA)","note":"Next 30 days window; 10-day trip (no Prestige Standard on 14-day return Jan 31); 2 seats left on return","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"CEB","cabin":"Prestige (Business) - Prestige Standard","out":"2027-07-13","ret":"2027-07-27","price":2192.29,"currency":"USD","layovers_out_hours":[3.42],"layover_airports_out":["ICN"],"layovers_ret_hours":[3.0],"layover_airports_ret":["ICN"],"flights":"KE032 + KE601 / KE602 + KE031","note":"July 2027 window; 1 seat left on return","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"CEB","cabin":"Prestige (Business) - Prestige Standard","out":"2027-12-02","ret":"2027-12-16","price":2192.29,"currency":"USD","layovers_out_hours":[1.17],"layover_airports_out":["ICN"],"layovers_ret_hours":[4.75],"layover_airports_ret":["ICN"],"flights":"KE032 + KE601 / KE602 + KE031","note":"Christmas 2027 window (bookable only to Dec 16, 2027)","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"PVG","cabin":"Prestige (Business) - Prestige Standard","out":"2027-01-11","ret":"2027-01-25","price":4164.59,"currency":"USD","layovers_out_hours":[4.0],"layover_airports_out":["ICN"],"layovers_ret_hours":[4.33],"layover_airports_ret":["ICN"],"flights":"KE5032 (AA) + KE893 / KE884 + KE5031 (AA)","note":"Next 30 days window","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"PVG","cabin":"Prestige (Business) - Prestige Standard","out":"2027-07-13","ret":"2027-07-27","price":4164.59,"currency":"USD","layovers_out_hours":[2.25],"layover_airports_out":["ICN"],"layovers_ret_hours":[3.33],"layover_airports_ret":["ICN"],"flights":"KE032 + KE891 / KE884 + KE5031 (AA)","note":"July 2027 window","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"},{"airline":"Korean Air","to":"PVG","cabin":"Prestige (Business) - Prestige Standard","out":"2027-12-02","ret":"2027-12-16","price":4164.59,"currency":"USD","layovers_out_hours":[1.42],"layover_airports_out":["ICN"],"layovers_ret_hours":[5.83],"layover_airports_ret":["ICN"],"flights":"KE032 + KE891 / KE894 + KE031","note":"Christmas 2027 window (bookable only to Dec 16, 2027)","book_url":"https://www.koreanair.com/us/en","checked_at":"2026-12-20T19:45:00-06:00"}],"skipped":[{"airline":"Cathay Pacific","reason":"Cathay's booking site showed 'System Maintenance' / 'An error occurred, please try again later' on every search tonight, so no flight results could be read (its date calendar alone showed from $2,593 for Taipei, Jan 4-18)."}]}
+{
+  "checked_at": "2026-12-20T20:20:00-06:00",
+  "results": [
+    {
+      "airline": "Korean Air",
+      "to": "CEB",
+      "cabin": "Prestige (Business) - Prestige Standard",
+      "out": "2027-07-13",
+      "ret": "2027-07-27",
+      "price": 4359.99,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$2,167.70 outbound + $2,192.29 return = $4,359.99 total shown by Korean Air",
+      "layovers_out_hours": [
+        3.42
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        3.0
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE601 / KE602 + KE031",
+      "note": "1 seat left on return",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-20T20:20:00-06:00"
+    }
+  ],
+  "skipped": [
+    {
+      "airline": "Korean Air",
+      "reason": "Taipei and Shanghai: last night's prices were one-way legs, removed; they'll be rechecked as full round trips"
+    },
+    {
+      "airline": "Cathay Pacific",
+      "reason": "its booking site showed 'System Maintenance' on Dec 20"
+    }
+  ]
+}
