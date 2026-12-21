@@ -34,7 +34,19 @@ SETTINGS_FILE = os.path.join(HERE, "settings.json")
 STATE_FILE = os.path.join(HERE, "state.json")
 PRICES_FILE = os.path.join(HERE, "docs", "airline_prices.json")
 STATUS_FILE = os.path.join(HERE, "docs", "status.json")
-OK_CABINS = {"premium economy", "premium plus", "business", "prestige", "first", "polaris"}
+CABIN_ORDER = ["Premium Economy", "Business", "First Class"]
+
+
+def cabin_class(name):
+    """Map an airline's own cabin name to Premium Economy / Business / First Class."""
+    n = (name or "").lower()
+    if "first" in n:
+        return "First Class"
+    if any(w in n for w in ("business", "prestige", "polaris", "royal laurel", "premium laurel")):
+        return "Business"
+    if "premium economy" in n or "premium plus" in n:
+        return "Premium Economy"
+    return None  # Economy or unknown: not wanted
 
 
 def load_json(path, default):
@@ -127,7 +139,7 @@ def main():
     # Only airline-site prices that are the full round-trip total are kept.
     # (Anything older without that mark, like one-way leg prices, is removed.)
     state["board"] = {k: v for k, v in state["board"].items()
-                      if v.get("source") == "airline" and v.get("total") is True}
+                      if v.get("source") == "airline" and v.get("total") is True and v.get("cabin_class")}
     state["history"] = [h for h in state["history"]
                         if h.get("source") == "airline" and h.get("total") is True]
 
@@ -137,11 +149,19 @@ def main():
     checked_at = prices.get("checked_at", "")
     sent = 0
 
+    # Cabins an airline doesn't sell on a route (e.g. EVA has no First Class).
+    state.setdefault("not_offered", {})
+    for n in prices.get("not_offered", []):
+        cc = n.get("cabin_class") or cabin_class(n.get("cabin", ""))
+        if cc in CABIN_ORDER:
+            state["not_offered"][f"{n.get('airline')}|{cc}"] = n.get("reason", "Not offered on these routes")
+
     for r in prices.get("results", []):
         try:
             price = float(r["price"])
             cabin = r.get("cabin", "")
-            if not any(c in cabin.lower() for c in OK_CABINS):
+            cclass = r.get("cabin_class") or cabin_class(cabin)
+            if cclass not in CABIN_ORDER:
                 continue  # below Premium Economy
             if r.get("currency", "USD") != "USD" or r.get("separate_tickets"):
                 continue
@@ -154,11 +174,11 @@ def main():
             ok = leg_ok(r.get("layovers_out_hours"), rules, price) and leg_ok(r.get("layovers_ret_hours"), rules, price)
             code = r["to"]
             city = cities.get(code, code)
-            key = f"{r['airline']}|{code}|{win}|{cabin}"
+            key = f"{r['airline']}|{code}|{win}|{cclass}"
             row = {
-                "source": "airline", "total": True, "id": slug(r["airline"], code, win, cabin),
+                "source": "airline", "total": True, "id": slug(r["airline"], code, win, cclass),
                 "airline": r["airline"], "seller": r["airline"], "airlines": r["airline"],
-                "city": city, "code": code, "window": win, "cabin": cabin,
+                "city": city, "code": code, "window": win, "cabin": cabin, "cabin_class": cclass,
                 "price": round(price), "out": r["out"], "ret": r.get("ret", ""),
                 "out_route": stops_text(r.get("layovers_out_hours"), r.get("layover_airports_out")),
                 "ret_route": stops_text(r.get("layovers_ret_hours"), r.get("layover_airports_ret")),
@@ -186,9 +206,9 @@ def main():
                   or (today - dt.date.fromisoformat(prev["date"])).days >= 7)
         if not should:
             continue
-        title = f"{label}: ${round(price):,} {cabin} DFW-{city} ({r['airline']})"
+        title = f"{label}: ${round(price):,} {cclass} DFW-{city} ({r['airline']})"
         note = "\nTaipei only - book Cebu/Shanghai separately from TPE." if code == "TPE" else ""
-        msg = (f"{win}: ${round(price):,} round trip, {cabin}, on {r['airline']}'s own website\n"
+        msg = (f"{win}: ${round(price):,} round-trip TOTAL, {cclass} ({cabin}), on {r['airline']}'s own website\n"
                f"Leave {r['out']}, return {r.get('ret', '')}\n"
                f"Going: {row['out_route']} | Return: {row['ret_route']}\n"
                f"{r.get('flights', '')}{note}\n"
@@ -202,7 +222,7 @@ def main():
     # Weekly "still working" summary on Sundays.
     if today.weekday() == 6 and state.get("last_summary") != today.isoformat():
         best = sorted((v for v in state["board"].values() if v["status"] == "direct"), key=lambda v: v["price"])[:10]
-        lines = [f"{v['airline']} {v['city']} / {v['window']} / {v['cabin']}: ${v['price']:,}" for v in best]
+        lines = [f"{v['airline']} {v['city']} / {v['window']} / {v.get('cabin_class', v['cabin'])}: ${v['price']:,}" for v in best]
         lines = lines or ["No airline prices that fit your rules yet."]
         skipped = prices.get("skipped", [])
         if skipped:
@@ -218,6 +238,9 @@ def main():
         "alerts": alerts, "rules": rules,
         "errors": [f"{s.get('airline', '?')}: {s.get('reason', '')}" for s in prices.get("skipped", [])],
         "board": sorted(state["board"].values(), key=lambda r: r["price"]),
+        "airlines": settings.get("airlines", []),
+        "cabins": CABIN_ORDER,
+        "not_offered": state.get("not_offered", {}),
         "history": state["history"],
     })
     print(f"Done. {len(prices.get('results', []))} airline prices read, {sent} alert(s) sent.")
