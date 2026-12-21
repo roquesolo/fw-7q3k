@@ -1,4 +1,11 @@
 {
+  "airlines": [
+    "EVA Air",
+    "United",
+    "Cathay Pacific",
+    "Korean Air",
+    "Starlux"
+  ],
   "alerts": {
     "heads_up": 2500,
     "normal": 2300,
@@ -10,12 +17,13 @@
       "airlines": "Korean Air",
       "book": "https://www.koreanair.com/us/en",
       "cabin": "Prestige (Business) - Prestige Standard",
+      "cabin_class": "Business",
       "checked": "2026-12-20T20:20:00-06:00",
       "city": "Cebu",
       "code": "CEB",
       "eva": false,
       "flights": "KE032 + KE601 / KE602 + KE031",
-      "id": "b-koreanair-ceb-july2027-prestige(business)-prestigestandard",
+      "id": "b-koreanair-ceb-july2027-business",
       "note": "1 seat left on return",
       "out": "2027-07-13",
       "out_route": "1 stop (ICN 3h25m)",
@@ -30,6 +38,11 @@
     }
   ],
   "cabin_checked": "airline websites",
+  "cabins": [
+    "Premium Economy",
+    "Business",
+    "First Class"
+  ],
   "errors": [
     "Korean Air: Taipei and Shanghai: last night's prices were one-way legs, removed; they'll be rechecked as full round trips",
     "Cathay Pacific: its booking site showed 'System Maintenance' on Dec 20"
@@ -37,6 +50,9 @@
   "history": [],
   "home": "DFW",
   "last_run": "2026-12-20T20:20:00-06:00",
+  "not_offered": {
+    "EVA Air|First Class": "EVA Air doesn't have First Class (its top cabin is Royal Laurel Business)"
+  },
   "rules": {
     "long_layover_ok_if_price_under": 800,
     "max_stops": 2,
