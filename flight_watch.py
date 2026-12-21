@@ -10,6 +10,9 @@ Where the prices come from:
 What this script does (runs on GitHub every time that file changes):
   * Applies Roque's rules:
       - Premium Economy or higher, one ticket, round trip, one total price.
+        A result must say "price_is_round_trip_total": true (the total shown
+        after BOTH the outbound and the return flight were picked), or it is
+        ignored. One-way / per-leg prices never reach the app or alerts.
       - Max 2 stops each way. 1 stop: layover <= 6 h. 2 stops: each <= 4 h.
         A longer single layover only if the price is under $800.
   * Sends phone alerts (ntfy): under $2,000 / $2,300 / $2,500.
@@ -121,9 +124,12 @@ def main():
     state = load_json(STATE_FILE, {})
     for k, v in (("alerted", {}), ("history", []), ("board", {}), ("last_summary", "")):
         state.setdefault(k, v)
-    # Old Google-based board entries are dropped: airline-site prices only now.
-    state["board"] = {k: v for k, v in state["board"].items() if v.get("source") == "airline"}
-    state["history"] = [h for h in state["history"] if h.get("source") == "airline"]
+    # Only airline-site prices that are the full round-trip total are kept.
+    # (Anything older without that mark, like one-way leg prices, is removed.)
+    state["board"] = {k: v for k, v in state["board"].items()
+                      if v.get("source") == "airline" and v.get("total") is True}
+    state["history"] = [h for h in state["history"]
+                        if h.get("source") == "airline" and h.get("total") is True]
 
     today = dt.date.today()
     alerts, rules = settings["alerts"], settings["layover_rules"]
@@ -139,6 +145,9 @@ def main():
                 continue  # below Premium Economy
             if r.get("currency", "USD") != "USD" or r.get("separate_tickets"):
                 continue
+            if r.get("price_is_round_trip_total") is not True:
+                print("Skipped (not marked as the full round-trip total):", r.get("airline"), r.get("to"), r.get("price"))
+                continue
             win = window_for(r["out"], settings["windows"], today)
             if not win:
                 continue
@@ -147,7 +156,7 @@ def main():
             city = cities.get(code, code)
             key = f"{r['airline']}|{code}|{win}|{cabin}"
             row = {
-                "source": "airline", "id": slug(r["airline"], code, win, cabin),
+                "source": "airline", "total": True, "id": slug(r["airline"], code, win, cabin),
                 "airline": r["airline"], "seller": r["airline"], "airlines": r["airline"],
                 "city": city, "code": code, "window": win, "cabin": cabin,
                 "price": round(price), "out": r["out"], "ret": r.get("ret", ""),
