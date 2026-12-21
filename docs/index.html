@@ -15,47 +15,55 @@
 <style>
   :root {
     --bg: #f4f1ea; --card: #ffffff; --ink: #18202c; --muted: #6b7280; --line: #e5e0d6;
-    --navy: #0f1b2d; --red: #c8372d; --amber: #c27a12; --blue: #2f6fb0; --green: #1f7a4d;
+    --navy: #0f1b2d; --red: #c8372d; --amber: #b86e08; --blue: #2f6fb0; --green: #1f7a4d;
+    --red-bg: #fde3e0; --amber-bg: #fdefd6; --blue-bg: #e2edf9;
   }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #0b1320; --card: #141f31; --ink: #eef1f6; --muted: #93a0b4; --line: #24324a; }
+    :root { --bg: #0b1320; --card: #141f31; --ink: #eef1f6; --muted: #93a0b4; --line: #24324a;
+            --red: #ff6b5e; --amber: #f2a93b; --blue: #6aa7ea;
+            --red-bg: #3a1716; --amber-bg: #3a2a10; --blue-bg: #13283f; }
   }
   * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
+  body { margin: 0; background: var(--bg); color: var(--ink);
     font: 16px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
-    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
-  }
+    padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); }
   header { background: var(--navy); color: #fff; padding: 22px 18px 18px; }
   header h1 { margin: 0; font-size: 24px; letter-spacing: -0.02em; }
-  header .sub { opacity: .75; font-size: 14px; margin-top: 4px; }
+  header .sub { opacity: .78; font-size: 14px; margin-top: 4px; }
+  .legend { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
+  .pill { font-size: 12px; padding: 3px 9px; border-radius: 99px; background: rgba(255,255,255,.14); }
   main { max-width: 760px; margin: 0 auto; padding: 14px 14px 40px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 22px 4px 8px; }
-  .legend { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px; }
-  .pill { font-size: 12px; padding: 3px 9px; border-radius: 99px; background: rgba(255,255,255,.12); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 10px; }
-  .row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
-  .price { font-size: 22px; font-weight: 700; font-variant-numeric: tabular-nums; }
-  .t3 { border-left: 5px solid var(--red); }   .t3 .price { color: var(--red); }
-  .t2 { border-left: 5px solid var(--amber); } .t2 .price { color: var(--amber); }
-  .t1 { border-left: 5px solid var(--blue); }  .t1 .price { color: var(--blue); }
-  .t0 { border-left: 5px solid var(--line); }
-  .title { font-weight: 600; }
-  .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
-  .tag { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 6px;
-         background: var(--line); color: var(--ink); margin-right: 4px; }
-  .eva { background: #1f7a4d; color: #fff; }
-  .direct { color: var(--green); font-weight: 600; }
-  .book { margin-top: 8px; font-weight: 700; color: var(--blue); }
-  .prow { display: flex; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
-  .prow:last-child { border-bottom: 0; }
-  .empty { color: var(--muted); text-align: center; padding: 22px; }
-  a { color: var(--blue); }
-  .err { background: #fde8e6; color: #7a1d16; border-color: #f3c3be; }
-  button { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--ink);
-           border-radius: 10px; padding: 8px 12px; }
-  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 4px 10px; }
-  .tabs button.on { background: var(--navy); color: #fff; border-color: var(--navy); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px; margin-bottom: 12px; }
+  .err { background: #fde8e6; color: #7a1d16; border-color: #f3c3be; font-size: 14px; }
+  .empty { color: var(--muted); text-align: center; padding: 18px; }
+  .airline { padding: 0; overflow: hidden; }
+  .ahead { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px;
+           background: var(--navy); color: #fff; }
+  .ahead h3 { margin: 0; font-size: 19px; }
+  .ahead .best { font-size: 14px; opacity: .85; }
+  .cabin { padding: 12px 16px; border-top: 1px solid var(--line); }
+  .cabin:first-of-type { border-top: 0; }
+  .ctitle { font-weight: 700; font-size: 15px; margin-bottom: 6px; display: flex; justify-content: space-between; }
+  .ctitle span { font-weight: 500; color: var(--muted); font-size: 13px; }
+  .fare { display: flex; justify-content: space-between; align-items: center; gap: 10px;
+          padding: 9px 10px; border-radius: 10px; margin: 4px 0; cursor: pointer; border: 1px solid transparent; }
+  .fare:hover { border-color: var(--line); }
+  .fare .where { font-weight: 600; font-size: 15px; }
+  .fare .det { color: var(--muted); font-size: 13px; }
+  .fare .price { font-size: 20px; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; text-align: right; }
+  .fare .tag { display: block; font-size: 11px; font-weight: 700; text-align: right; }
+  .t3 { background: var(--red-bg); border-color: var(--red); }   .t3 .price, .t3 .tag { color: var(--red); }
+  .t2 { background: var(--amber-bg); border-color: var(--amber); } .t2 .price, .t2 .tag { color: var(--amber); }
+  .t1 { background: var(--blue-bg); border-color: var(--blue); }  .t1 .price, .t1 .tag { color: var(--blue); }
+  .bad { opacity: .55; }
+  .none { color: var(--muted); font-size: 14px; padding: 4px 2px; }
+  .alert { display: flex; justify-content: space-between; gap: 10px; cursor: pointer; }
+  .alert .price { font-size: 20px; font-weight: 800; }
+  .meta { color: var(--muted); font-size: 13px; }
+  .eva { background: #1f7a4d; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 6px; margin-left: 6px; }
+  button { font: inherit; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 10px; padding: 8px 12px; }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -66,34 +74,48 @@
     <span class="pill">🚨 under <span id="l3">$2,000</span></span>
     <span class="pill">🔔 under <span id="l2">$2,300</span></span>
     <span class="pill">👀 under <span id="l1">$2,500</span></span>
-    <span class="pill">⭐ EVA</span>
   </div>
 </header>
 <main>
   <div id="errors"></div>
   <h2>Alerts sent</h2>
   <div id="history"></div>
-  <h2>Airline prices</h2>
-  <div class="tabs" id="tabs"></div>
-  <div id="board"></div>
-  <h2>Didn’t fit your rules</h2>
-  <div id="pending"></div>
+  <h2>Prices by airline</h2>
+  <div id="airlines"></div>
   <p class="meta" style="text-align:center;margin-top:24px">
-    Every price here was read straight off the airline’s own website: one ticket, round trip, Premium Economy or higher.
+    Every price is the <b>full round-trip total</b> for 1 adult (going and coming back, taxes included),
+    read straight off the airline’s own website. Tap a price to open that airline’s site.
   </p>
   <p style="text-align:center"><button onclick="load()">Refresh</button></p>
 </main>
 <script>
+{
 const $ = id => document.getElementById(id);
-const money = n => "$" + Number(n).toLocaleString("en-US");
-const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const money = n => "$" + Math.round(Number(n)).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const when = iso => { try { return new Date(iso).toLocaleString([], {month:"short", day:"numeric", hour:"numeric", minute:"2-digit"}); } catch { return iso; } };
-const niceDate = d => d ? new Date(d + "T12:00:00").toLocaleDateString([], {month:"short", day:"numeric", year:"numeric"}) : "";
-let data = null, tab = "All";
+const day = d => d ? new Date(d + "T12:00:00").toLocaleDateString([], {month:"short", day:"numeric"}) : "";
+const TAGS = {3: "🚨 Super deal", 2: "🔔 Good deal", 1: "👀 Worth a look"};
+let data = null, links = [];
 
-function tier(p, a) { if (p == null) return 0; if (p < a.super_high) return 3; if (p < a.normal) return 2; if (p < a.heads_up) return 1; return 0; }
+function tier(p, a) { if (p < a.super_high) return 3; if (p < a.normal) return 2; if (p < a.heads_up) return 1; return 0; }
+function link(url) { links.push(url || ""); return links.length - 1; }
+
+function fareRow(r, a) {
+  const ok = r.status === "direct";
+  const t = ok ? tier(r.price, a) : 0;
+  const stops = `Going: ${esc(r.out_route)} · Back: ${esc(r.ret_route)}`;
+  return `<div class="fare ${ok ? "t" + t : "bad"}" data-l="${link(r.book)}">
+    <div><div class="where">${esc(r.city)} · ${esc(r.window)}</div>
+      <div class="det">${day(r.out)} → ${day(r.ret)} · ${stops}</div>
+      ${r.flights ? `<div class="det">${esc(r.flights)}${r.note ? " · " + esc(r.note) : ""}</div>` : ""}
+      ${ok ? "" : `<div class="det">Layovers too long for your rules</div>`}</div>
+    <div><div class="price">${money(r.price)}</div>${ok && t ? `<span class="tag">${TAGS[t]}</span>` : `<span class="tag" style="color:var(--muted)">round trip</span>`}</div>
+  </div>`;
+}
 
 function render() {
+  links = [];
   const a = data.alerts;
   $("l3").textContent = money(a.super_high); $("l2").textContent = money(a.normal); $("l1").textContent = money(a.heads_up);
   $("sub").textContent = data.last_run ? `From ${data.home} · airline websites checked ${when(data.last_run)}` : `From ${data.home} · waiting for the first airline check`;
@@ -101,74 +123,52 @@ function render() {
     ? `<div class="card err">Couldn’t check last time: ${data.errors.map(esc).join("; ")}</div>` : "";
 
   const h = data.history || [];
-  $("history").innerHTML = h.length ? h.slice(0, 15).map((x, i) => `
-    <div class="card t${x.level}" style="cursor:pointer" data-k="h${i}">
-      <div class="row"><div class="title">${esc(x.city)} · ${esc(x.airline || "")} · ${esc(x.cabin)}</div><div class="price">${money(x.price)}</div></div>
-      <div class="meta">${esc(x.window)} · ${niceDate(x.out)} → ${niceDate(x.ret)}</div>
-      <div class="meta">${/EVA/i.test(x.airlines) ? '<span class="tag eva">EVA</span>' : ""}${esc(x.airlines)}</div>
-      <div class="meta">Alert sent ${when(x.when)}</div>
-      ${x.book ? `<div class="book">Book on ${esc(x.airline || x.seller || "the airline")}’s website →</div>` : ""}
-    </div>`).join("") : `<div class="card empty">No alerts yet. When a deal hits your price lines, it shows up here and on your phone.</div>`;
+  $("history").innerHTML = h.length ? h.slice(0, 10).map(x => `
+    <div class="card alert t${x.level}" data-l="${link(x.book)}" style="border-left:5px solid">
+      <div><div class="where"><b>${esc(x.airline)}</b> · ${esc(x.cabin_class || x.cabin)} · ${esc(x.city)}</div>
+        <div class="meta">${day(x.out)} → ${day(x.ret)} · alert sent ${when(x.when)}</div></div>
+      <div class="price">${money(x.price)}</div>
+    </div>`).join("") : `<div class="card empty">No alerts yet. When a round-trip total hits your price lines, it shows up here and on your phone.</div>`;
 
-  const windows = ["All", ...new Set((data.board || []).map(r => r.window))];
-  $("tabs").innerHTML = windows.map(w => `<button class="${w === tab ? "on" : ""}" data-w="${esc(w)}">${esc(w)}</button>`).join("");
-  $("tabs").querySelectorAll("button").forEach(b => b.onclick = () => { tab = b.dataset.w; render(); });
+  const board = data.board || [];
+  const names = [...new Set([...(data.airlines || []), ...board.map(r => r.airline)])];
+  const cabins = data.cabins || ["Premium Economy", "Business", "First Class"];
+  $("airlines").innerHTML = names.map(name => {
+    const rows = board.filter(r => r.airline === name);
+    const good = rows.filter(r => r.status === "direct");
+    const best = good.length ? Math.min(...good.map(r => r.price)) : null;
+    const blocks = cabins.map(c => {
+      const list = rows.filter(r => (r.cabin_class || "") === c).sort((x, y) => (x.status !== "direct") - (y.status !== "direct") || x.price - y.price);
+      const no = (data.not_offered || {})[name + "|" + c];
+      const body = list.length ? list.map(r => fareRow(r, a)).join("")
+        : `<div class="none">${no ? esc(no) : "Not checked yet"}</div>`;
+      const low = list.filter(r => r.status === "direct");
+      return `<div class="cabin"><div class="ctitle">${esc(c)}${low.length ? `<span>from ${money(Math.min(...low.map(r => r.price)))}</span>` : ""}</div>${body}</div>`;
+    }).join("");
+    return `<div class="card airline">
+      <div class="ahead"><h3>${esc(name)}${/eva/i.test(name) ? '<span class="eva">★ favorite</span>' : ""}</h3>
+        <div class="best">${best != null ? "best " + money(best) : ""}</div></div>${blocks}</div>`;
+  }).join("") || `<div class="card empty">No airline prices yet.</div>`;
 
-  const all = (data.board || []).filter(r => tab === "All" || r.window === tab);
-  const rows = all.filter(r => r.status === "direct");
-  const pending = all.filter(r => r.status !== "direct");
-  $("board").innerHTML = rows.length ? rows.map((r, i) => {
-    const t = r.status === "direct" ? tier(r.price, a) : 0;
-    const label = `<span class="direct">✓ Price from ${esc(r.airline)}’s website</span>`;
-    return `<div class="card t${t}" style="cursor:pointer" data-k="r${i}">
-      <div class="row"><div class="title">${esc(r.city)} · ${esc(r.airline)} · ${esc(r.cabin)}</div>
-        <div class="price">${money(r.price)}</div></div>
-      <div class="meta">${esc(r.window)}${r.out ? " · " + niceDate(r.out) + " → " + niceDate(r.ret) : ""}</div>
-      ${r.airlines ? `<div class="meta">${r.eva ? '<span class="tag eva">EVA</span>' : ""}${esc(r.airlines)}</div>` : ""}
-      ${r.out_route ? `<div class="meta">Going: ${esc(r.out_route)} · Return: ${esc(r.ret_route)}</div>` : ""}
-      <div class="meta">${label} · checked ${when(r.checked)}</div>
-      ${r.flights ? `<div class="meta">${esc(r.flights)}${r.note ? " · " + esc(r.note) : ""}</div>` : ""}
-      ${r.book ? `<div class="book">Book on ${esc(r.airline)}’s website →</div>` : ""}
-    </div>`; }).join("") : `<div class="card empty">No airline-confirmed prices here yet.</div>`;
-  $("pending").innerHTML = pending.length ? `<div class="card">${pending.map(r => `
-      <div class="prow"><span>${esc(r.city)} · ${esc(r.airline || "")} · ${esc(r.cabin)} · ${esc(r.window)}</span>
-      <span class="meta">${r.status === "skipped" ? money(r.price) + " · layovers too long" : "Checking…"}</span></div>`).join("")}</div>` : "";
-  document.querySelectorAll("[data-k]").forEach(el => el.onclick = () => {
-    const k = el.dataset.k, n = +k.slice(1);
-    go(k[0] === "h" ? h[n] : rows[n], false);
+  document.querySelectorAll("[data-l]").forEach(el => el.onclick = () => {
+    const u = links[+el.dataset.l]; if (u) window.open(u, "_blank");
   });
 }
-
-// Book: open the airline's own website.
-function go(item, sameWindow) {
-  if (!item || item.price == null) return;
-  if (!item.book) return;
-  if (sameWindow) location.href = item.book; else window.open(item.book, "_blank");
-}
-
-// Phone alert taps arrive as #b-... : go straight to that booking.
-let handledHash = "";
-function fromHash() {
-  const id = location.hash.slice(1);
-  if (!id.startsWith("b-") || id === handledHash || !data) return;
-  handledHash = id;
-  const item = (data.history || []).find(x => x.id === id) || (data.board || []).find(x => x.id === id);
-  if (item) { $("sub").textContent = "Opening your booking…"; go(item, true); }
-}
-window.addEventListener("hashchange", fromHash);
 
 async function load() {
   try {
     const r = await fetch("status.json?t=" + Date.now(), {cache: "no-store"});
     if (!r.ok) throw new Error(r.status);
-    data = await r.json(); render(); fromHash();
+    data = await r.json(); render();
   } catch (e) {
-    $("sub").textContent = "No data yet. Run the watcher once on GitHub, then refresh.";
+    $("sub").textContent = "No data yet.";
   }
 }
+window.load = load;
 load();
 setInterval(load, 10 * 60 * 1000);
 document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+}
 </script>
 </body>
 </html>
