@@ -26,7 +26,8 @@
       "flights": "KE032 + KE601 / KE602 + KE031",
       "note": "1 seat left on return",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-20T20:20:00-06:00"
+      "checked_at": "2026-12-20T20:20:00-06:00",
+      "cabin_class": "Business"
     }
   ],
   "skipped": [
@@ -37,6 +38,13 @@
     {
       "airline": "Cathay Pacific",
       "reason": "its booking site showed 'System Maintenance' on Dec 20"
+    }
+  ],
+  "not_offered": [
+    {
+      "airline": "EVA Air",
+      "cabin_class": "First Class",
+      "reason": "EVA Air doesn't have First Class (its top cabin is Royal Laurel Business)"
     }
   ]
 }
