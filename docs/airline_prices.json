@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T19:56:00-06:00",
+  "checked_at": "2026-12-26T06:48:16+00:00",
   "results": [
     {
       "airline": "Korean Air",
@@ -7,72 +7,14 @@
       "window": "Next 30 days",
       "cabin": "Prestige",
       "cabin_class": "Business",
-      "out": "2027-01-13",
-      "ret": "2027-01-27",
+      "out": "2027-01-11",
+      "ret": "2027-01-25",
       "price": 5764.79,
       "currency": "USD",
       "price_is_round_trip_total": true,
       "price_breakdown": "$2,866.80 out + $2,897.99 back = $5,764.79 Total amount shown",
       "layovers_out_hours": [
-        3.5
-      ],
-      "layover_airports_out": [
-        "ICN"
-      ],
-      "layovers_ret_hours": [
-        7.5
-      ],
-      "layover_airports_ret": [
-        "ICN"
-      ],
-      "flights": "KE5032 (American Airlines) + KE5693 (China Airlines) / KE5692 (China Airlines) + KE5031 (American Airlines)",
-      "note": "Prestige Standard fare; 4 seat(s) left at this fare outbound; 4 seat(s) left at this fare on return",
-      "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
-    },
-    {
-      "airline": "Korean Air",
-      "to": "TPE",
-      "window": "July 2027",
-      "cabin": "Prestige",
-      "cabin_class": "Business",
-      "out": "2027-07-12",
-      "ret": "2027-07-26",
-      "price": 5864.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$2,916.80 out + $2,947.99 back = $5,864.79 Total amount shown",
-      "layovers_out_hours": [
-        3.42
-      ],
-      "layover_airports_out": [
-        "ICN"
-      ],
-      "layovers_ret_hours": [
-        6.42
-      ],
-      "layover_airports_ret": [
-        "ICN"
-      ],
-      "flights": "KE032 + KE5693 (China Airlines) / KE5692 (China Airlines) + KE5031 (American Airlines)",
-      "note": "Prestige Standard fare; 4 seat(s) left at this fare outbound; 4 seat(s) left at this fare on return",
-      "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
-    },
-    {
-      "airline": "Korean Air",
-      "to": "TPE",
-      "window": "Christmas 2027",
-      "cabin": "Prestige",
-      "cabin_class": "Business",
-      "out": "2027-12-01",
-      "ret": "2027-12-15",
-      "price": 5864.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$2,916.80 out + $2,947.99 back = $5,864.79 Total amount shown",
-      "layovers_out_hours": [
-        2.67
+        21.08
       ],
       "layover_airports_out": [
         "ICN"
@@ -83,43 +25,68 @@
       "layover_airports_ret": [
         "ICN"
       ],
-      "flights": "KE032 + KE5693 (China Airlines) / KE2030 + KE031",
-      "note": "Prestige Standard fare; 4 seat(s) left at this fare outbound",
+      "flights": "KE5032 (operated by American) + KE2027 / KE2030 + KE031",
+      "note": "Prestige Standard fare; return 4 seats left",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
-      "to": "CEB",
-      "window": "Next 30 days",
-      "cabin": "First",
-      "cabin_class": "First Class",
-      "out": "2027-01-10",
-      "ret": "2027-01-24",
-      "price": 23599.69,
+      "to": "TPE",
+      "window": "July 2027",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "out": "2027-07-07",
+      "ret": "2027-07-21",
+      "price": 5864.79,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$11,785.30 out + $11,814.39 back = $23,599.69 Total amount shown",
+      "price_breakdown": "$2,916.80 out + $2,947.99 back = $5,864.79 Total amount shown",
       "layovers_out_hours": [
-        1.6,
-        1.5
+        15.92
       ],
       "layover_airports_out": [
-        "ORD",
         "ICN"
       ],
       "layovers_ret_hours": [
-        3.17,
-        1.42
+        1.92
       ],
       "layover_airports_ret": [
-        "ICN",
-        "ATL"
+        "ICN"
       ],
-      "flights": "AA2999 (American Airlines) + KE038 + KE601 / KE602 + KE033 + DL961 (Delta Air Lines)",
-      "note": "First fare; 2 seat(s) left at this fare outbound; 5 seat(s) left at this fare on return",
+      "flights": "KE032 + KE2021 / KE2022 + KE5031 (operated by American)",
+      "note": "Prestige Standard fare; 8 seats out, 7 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "TPE",
+      "window": "Christmas 2027",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "out": "2027-12-01",
+      "ret": "2027-12-15",
+      "price": 5864.79,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$2,916.80 out + $2,947.99 back = $5,864.79 Total amount shown",
+      "layovers_out_hours": [
+        14.42
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        11.42
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE2021 / KE2030 + KE031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -127,14 +94,14 @@
       "window": "Next 30 days",
       "cabin": "Prestige",
       "cabin_class": "Business",
-      "out": "2027-01-10",
-      "ret": "2027-01-25",
-      "price": 4624.69,
+      "out": "2027-01-15",
+      "ret": "2027-01-27",
+      "price": 4614.69,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$2,422.30 out + $2,202.39 back = $4,624.69 Total amount shown",
+      "price_breakdown": "$2,422.30 out + $2,192.39 back = $4,614.69 Total amount shown",
       "layovers_out_hours": [
-        1.6,
+        11.18,
         1.5
       ],
       "layover_airports_out": [
@@ -142,50 +109,15 @@
         "ICN"
       ],
       "layovers_ret_hours": [
-        5.08,
-        3.58
+        13.25
       ],
       "layover_airports_ret": [
-        "ICN",
-        "ORD"
-      ],
-      "flights": "AA2999 (American Airlines) + KE038 + KE601 / KE602 + KE037 + AA2976 (American Airlines)",
-      "note": "Prestige Standard fare; 2 seat(s) left at this fare outbound; 2 seat(s) left at this fare on return",
-      "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
-    },
-    {
-      "airline": "Korean Air",
-      "to": "CEB",
-      "window": "July 2027",
-      "cabin": "First",
-      "cabin_class": "First Class",
-      "out": "2027-07-10",
-      "ret": "2027-07-24",
-      "price": 23599.69,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$11,785.30 out + $11,814.39 back = $23,599.69 Total amount shown",
-      "layovers_out_hours": [
-        0.85,
-        2.25
-      ],
-      "layover_airports_out": [
-        "ATL",
         "ICN"
       ],
-      "layovers_ret_hours": [
-        2.25,
-        1.42
-      ],
-      "layover_airports_ret": [
-        "ICN",
-        "ATL"
-      ],
-      "flights": "DL839 (Delta Air Lines) + KE036 + KE601 / KE602 + KE033 + DL414 (Delta Air Lines)",
-      "note": "First fare; 7 seat(s) left at this fare outbound; 6 seat(s) left at this fare on return",
+      "flights": "AA3072 (American) + KE038 + KE601 / KE602 + KE5031 (operated by American)",
+      "note": "12-day trip (no Prestige flights back on the 14-day date); Prestige Standard; 4 seats out, 7 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -193,12 +125,12 @@
       "window": "July 2027",
       "cabin": "Prestige",
       "cabin_class": "Business",
-      "out": "2027-07-12",
-      "ret": "2027-07-26",
-      "price": 4360.09,
+      "out": "2027-07-15",
+      "ret": "2027-07-29",
+      "price": 4360.19,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$2,167.80 out + $2,192.29 back = $4,360.09 Total amount shown",
+      "price_breakdown": "$2,167.80 out + $2,192.39 back = $4,360.19 Total amount shown",
       "layovers_out_hours": [
         3.42
       ],
@@ -206,15 +138,15 @@
         "ICN"
       ],
       "layovers_ret_hours": [
-        3
+        3.0
       ],
       "layover_airports_ret": [
         "ICN"
       ],
       "flights": "KE032 + KE601 / KE602 + KE031",
-      "note": "Prestige Standard fare; 6 seat(s) left at this fare outbound; 5 seat(s) left at this fare on return",
+      "note": "Prestige Standard; 6 seats out, 8 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -223,27 +155,21 @@
       "cabin": "Prestige",
       "cabin_class": "Business",
       "out": "2027-12-01",
-      "ret": "2027-12-15",
-      "price": 4360.09,
+      "ret": "2027-12-13",
+      "price": 4360.19,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$2,167.80 out + $2,192.29 back = $4,360.09 Total amount shown",
+      "price_breakdown": "$2,167.80 out + $2,192.39 back = $4,360.19 Total amount shown",
       "layovers_out_hours": [
         1.17
       ],
       "layover_airports_out": [
         "ICN"
       ],
-      "layovers_ret_hours": [
-        4.75
-      ],
-      "layover_airports_ret": [
-        "ICN"
-      ],
       "flights": "KE032 + KE601 / KE602 + KE031",
-      "note": "Prestige Standard fare; 5 seat(s) left at this fare outbound; 8 seat(s) left at this fare on return",
+      "note": "12-day trip; same return fare also on Dec 14-16; Prestige Standard; 5 seats out, 8 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -258,21 +184,15 @@
       "price_is_round_trip_total": true,
       "price_breakdown": "$4,142.80 out + $4,164.69 back = $8,307.49 Total amount shown",
       "layovers_out_hours": [
-        4
+        4.0
       ],
       "layover_airports_out": [
         "ICN"
       ],
-      "layovers_ret_hours": [
-        4.33
-      ],
-      "layover_airports_ret": [
-        "ICN"
-      ],
-      "flights": "KE5032 (American Airlines) + KE893 / KE884 + KE5031 (American Airlines)",
-      "note": "Prestige Standard fare; 3 seat(s) left at this fare on return",
+      "flights": "KE5032 (operated by American) + KE893 / KE884 + KE5031 (operated by American)",
+      "note": "Prestige fare; return 3 seats left",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -280,8 +200,8 @@
       "window": "July 2027",
       "cabin": "Prestige",
       "cabin_class": "Business",
-      "out": "2027-07-11",
-      "ret": "2027-07-25",
+      "out": "2027-07-15",
+      "ret": "2027-07-29",
       "price": 8307.49,
       "currency": "USD",
       "price_is_round_trip_total": true,
@@ -292,16 +212,10 @@
       "layover_airports_out": [
         "ICN"
       ],
-      "layovers_ret_hours": [
-        5.42
-      ],
-      "layover_airports_ret": [
-        "ICN"
-      ],
       "flights": "KE032 + KE891 / KE894 + KE031",
-      "note": "Prestige Standard fare; 8 seat(s) left at this fare outbound; 6 seat(s) left at this fare on return",
+      "note": "Prestige Standard; 6 seats out, 8 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:31:00+00:00"
     },
     {
       "airline": "Korean Air",
@@ -309,8 +223,8 @@
       "window": "Christmas 2027",
       "cabin": "Prestige",
       "cabin_class": "Business",
-      "out": "2027-12-01",
-      "ret": "2027-12-15",
+      "out": "2027-12-05",
+      "ret": "2027-12-19",
       "price": 8307.49,
       "currency": "USD",
       "price_is_round_trip_total": true,
@@ -321,29 +235,74 @@
       "layover_airports_out": [
         "ICN"
       ],
-      "layovers_ret_hours": [
-        5.83
+      "flights": "KE032 + KE891 / KE894 + KE031",
+      "note": "Prestige Standard; 8 seats out",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-26T06:31:00+00:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "CEB",
+      "window": "July 2027",
+      "cabin": "First",
+      "cabin_class": "First Class",
+      "out": "2027-07-15",
+      "ret": "2027-07-29",
+      "price": 23599.79,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$11,785.30 out + $11,814.49 back = $23,599.79 Total amount shown",
+      "layovers_out_hours": [
+        0.85,
+        2.25
       ],
-      "layover_airports_ret": [
+      "layover_airports_out": [
+        "ATL",
         "ICN"
       ],
-      "flights": "KE032 + KE891 / KE894 + KE031",
-      "note": "Prestige Standard fare; 8 seat(s) left at this fare outbound",
+      "flights": "DL839 (Delta) + KE036 + KE601 / KE602 + KE033 + DL414 (Delta)",
+      "note": "First Class only on the Atlanta-Seoul leg; routed via Atlanta; 6 seats out, 7 back",
       "book_url": "https://www.koreanair.com/us/en",
-      "checked_at": "2026-12-24T19:56:00-06:00"
+      "checked_at": "2026-12-26T06:37:00+00:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "CEB",
+      "window": "Next 30 days",
+      "cabin": "First",
+      "cabin_class": "First Class",
+      "out": "2027-01-10",
+      "ret": "2027-01-24",
+      "price": 23599.79,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$11,785.30 out + $11,814.49 back = $23,599.79 Total amount shown",
+      "layovers_out_hours": [
+        1.6,
+        1.5
+      ],
+      "layover_airports_out": [
+        "ORD",
+        "ICN"
+      ],
+      "flights": "AA2999 (American) + KE038 + KE601 / KE602 + KE033 + DL961 (Delta)",
+      "note": "First Class only on the long-haul Korean Air leg; 1 seat left outbound",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-26T06:39:00+00:00"
     }
   ],
   "skipped": [
     {
       "airline": "Cathay Pacific",
-      "reason": "Cathay's booking site showed 'An error occurred while processing your request. Please try again later.' on two tries, so no prices could be read tonight"
+      "reason": "Cathay's booking site showed a 'System Maintenance' page and then 'An error occurred while processing your request. Please try again later.' on every search tonight (3 tries), so no prices could be read."
     },
     {
       "airline": "Korean Air",
-      "to": "CEB",
-      "window": "Christmas 2027",
-      "cabin_class": "First Class",
-      "reason": "Korean Air only sells up to Dec 20, 2027 so far, and its fare calendar showed no First Class flights for the Dec 1-6 departures that fit"
+      "reason": "First Class to Taipei and Shanghai: Korean Air's site said 'There is no flight schedule on the itinerary/date you searched' (Taipei July; Shanghai January and December) and its fare grid showed no First Class flights (Taipei January and July; Shanghai July)."
+    },
+    {
+      "airline": "Korean Air",
+      "reason": "First Class to Cebu for Christmas 2027: Korean Air's site said 'There is no flight schedule on the itinerary/date you searched' for the Dec 4-18 dates."
     }
   ],
   "not_offered": [
@@ -355,19 +314,7 @@
     {
       "airline": "Korean Air",
       "cabin_class": "Premium Economy",
-      "reason": "Korean Air's cabin menu only offers Economy, Prestige (Business) and First Class"
-    },
-    {
-      "airline": "Korean Air",
-      "to": "TPE",
-      "cabin_class": "First Class",
-      "reason": "Korean Air's fare calendar said 'There are no flights available' in First Class to Taipei for all three date windows"
-    },
-    {
-      "airline": "Korean Air",
-      "to": "PVG",
-      "cabin_class": "First Class",
-      "reason": "Korean Air's fare calendar said 'There are no flights available' in First Class to Shanghai for all three date windows"
+      "reason": "Korean Air's cabin menu only offers Economy, Prestige (Business) and First Class - no Premium Economy"
     }
   ]
 }
