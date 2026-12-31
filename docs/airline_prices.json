@@ -1,720 +1,344 @@
 {
-  "checked_at": "2026-12-29T20:09:00-06:00",
+  "checked_at": "2026-12-30T20:05:00-06:00",
   "results": [
     {
-      "airline": "United",
-      "to": "CEB",
-      "cabin": "United Polaris business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-06",
-      "ret": "2027-07-20",
-      "price": 6811,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$6,811 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.78,
-        2.5
-      ],
-      "layover_airports_out": [
-        "SFO",
-        "NRT"
-      ],
-      "flights": "UA1840 + UA7949 + UA32 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-07-06&r=2027-07-20&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00",
-      "note": "Includes an ANA-operated Tokyo-Cebu leg"
-    },
-    {
-      "airline": "United",
-      "to": "CEB",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 2079,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$2,079 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.45,
-        2.92
-      ],
-      "layover_airports_out": [
-        "SFO",
-        "NRT"
-      ],
-      "flights": "UA1840 + UA837 + UA32 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-07-13&r=2027-07-27&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00",
-      "note": "Includes an ANA-operated Tokyo-Cebu leg"
-    },
-    {
-      "airline": "United",
-      "to": "CEB",
-      "cabin": "United Polaris business",
+      "airline": "Korean Air",
+      "to": "TPE",
+      "cabin": "Prestige",
       "cabin_class": "Business",
       "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 6811,
+      "out": "2027-01-13",
+      "ret": "2027-01-27",
+      "price": 4914.79,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$6,811 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
+      "price_breakdown": "$2,441.80 out + $2,472.99 back = $4,914.79 Total amount shown",
       "layovers_out_hours": [
-        1.65,
+        3.5
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        3
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE5032 + KE5693 / KE2026 + KE5031",
+      "note": "Prestige Standard fare; DFW-ICN leg operated by American Airlines, ICN-TPE by China Airlines",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "TPE",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "window": "July 2027",
+      "out": "2027-07-12",
+      "ret": "2027-07-26",
+      "price": 4914.79,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$2,441.80 out + $2,472.99 back = $4,914.79 Total amount shown",
+      "layovers_out_hours": [
+        3.42
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        6.42
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE5693 / KE5692 + KE5031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "TPE",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "window": "Christmas 2027",
+      "out": "2027-12-08",
+      "ret": "2027-12-22",
+      "price": 4914.79,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$2,441.80 out + $2,472.99 back = $4,914.79 Total amount shown",
+      "layovers_out_hours": [
         2.67
       ],
       "layover_airports_out": [
-        "SFO",
-        "NRT"
+        "ICN"
       ],
-      "flights": "UA790 + UA837 + UA32 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00",
-      "note": "Includes an ANA-operated Tokyo-Cebu leg"
+      "layovers_ret_hours": [
+        11.42
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE5693 / KE2030 + KE031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     },
     {
-      "airline": "United",
+      "airline": "Korean Air",
       "to": "CEB",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 1971,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$1,971 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.65,
-        2.67
-      ],
-      "layover_airports_out": [
-        "SFO",
-        "NRT"
-      ],
-      "flights": "UA790 + UA837 + UA32 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=CEB&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00",
-      "note": "United labels this Premium Plus fare 'Mixed cabin' (Premium Plus only on part of the trip); NRT-CEB leg operated by ANA"
-    },
-    {
-      "airline": "United",
-      "to": "PVG",
-      "cabin": "United Polaris business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-06",
-      "ret": "2027-07-20",
-      "price": 8004,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$8,004 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        2.62
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA1840 + UA857 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2027-07-06&r=2027-07-20&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "PVG",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "July 2027",
-      "out": "2027-07-06",
-      "ret": "2027-07-20",
-      "price": 3614,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$3,614 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.5,
-        1.83
-      ],
-      "layover_airports_out": [
-        "IAH",
-        "LAX"
-      ],
-      "flights": "UA2670 + UA469 + UA198 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2027-07-06&r=2027-07-20&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "PVG",
-      "cabin": "United Polaris business",
+      "cabin": "Prestige",
       "cabin_class": "Business",
       "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 10804,
+      "out": "2027-01-16",
+      "ret": "2027-01-27",
+      "price": 4614.59,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$10,804 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
+      "price_breakdown": "$2,422.30 out + $2,192.29 back = $4,614.59 Total amount shown",
       "layovers_out_hours": [
-        3.82
+        1.6,
+        1.5
       ],
       "layover_airports_out": [
-        "SFO"
+        "ORD",
+        "ICN"
       ],
-      "flights": "UA790 + UA857 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
+      "layovers_ret_hours": [
+        13.25
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "AA2999 + KE038 + KE601 / KE602 + KE5031",
+      "note": "11-day trip: no reasonably priced 14-day Prestige dates in the next 30 days (cheapest 14-day was $20,420)",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     },
     {
-      "airline": "United",
-      "to": "PVG",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 5194,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$5,194 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        3.82
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA790 + UA857 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=PVG&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "TPE",
-      "cabin": "United Polaris business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 5861,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$5,861 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.82
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA1953 + UA871 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-07-13&r=2027-07-27&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "TPE",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 2127,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$2,127 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        1.82
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA1953 + UA871 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-07-13&r=2027-07-27&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "TPE",
-      "cabin": "United Polaris business",
-      "cabin_class": "Business",
-      "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 5361,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$5,361 in the United Polaris column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        4.48
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA790 + UA871 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "United",
-      "to": "TPE",
-      "cabin": "United Premium Plus",
-      "cabin_class": "Premium Economy",
-      "window": "Next 30 days",
-      "out": "2027-01-12",
-      "ret": "2027-01-26",
-      "price": 3021,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$3,021 in the United Premium Plus column; United's results page states \"All fares shown are the total price roundtrip, per person\"",
-      "layovers_out_hours": [
-        3.38
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "flights": "UA584 + UA853 (outbound; return chosen on next page)",
-      "book_url": "https://www.united.com/en/us/fsr/choose-flights?f=DFW&t=TPE&d=2027-01-12&r=2027-01-26&px=1&taxng=1&newHP=True&clm=7&st=bestmatches&tqp=R",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "EVA Air",
-      "to": "TPE",
-      "cabin": "Premium Economy",
-      "cabin_class": "Premium Economy",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 2991.19,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$1,665.00 out + $1,326.19 back = $2,991.19 \"Total price\" shown on EVA's booking summary",
-      "layovers_out_hours": [],
-      "layover_airports_out": [],
-      "layovers_ret_hours": [],
-      "layover_airports_ret": [],
-      "flights": "BR49 / BR50",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "EVA Air",
-      "to": "TPE",
-      "cabin": "Premium Economy",
-      "cabin_class": "Premium Economy",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 2726.19,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$1,280.00 out + $1,446.19 back = $2,726.19 \"Total price\" shown on EVA's booking summary",
-      "layovers_out_hours": [],
-      "layover_airports_out": [],
-      "layovers_ret_hours": [],
-      "layover_airports_ret": [],
-      "flights": "BR49 / BR50",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "EVA Air",
-      "to": "TPE",
-      "cabin": "Royal Laurel / Premium Laurel Business",
-      "cabin_class": "Business",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 6084.19,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$3,027.00 out + $3,057.19 back = $6,084.19 \"Total price\" shown on EVA's booking summary",
-      "layovers_out_hours": [],
-      "layover_airports_out": [],
-      "layovers_ret_hours": [],
-      "layover_airports_ret": [],
-      "flights": "BR49 / BR50",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "EVA Air",
-      "to": "TPE",
-      "cabin": "Royal Laurel / Premium Laurel Business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 6312.19,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "$3,141.00 out + $3,171.19 back = $6,312.19 \"Total price\" shown on EVA's booking summary",
-      "layovers_out_hours": [],
-      "layover_airports_out": [],
-      "layovers_ret_hours": [],
-      "layover_airports_ret": [],
-      "flights": "BR49 / BR50",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "EVA Air",
+      "airline": "Korean Air",
       "to": "CEB",
-      "cabin": "Business",
+      "cabin": "Prestige",
       "cabin_class": "Business",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 6109.99,
+      "window": "July 2027",
+      "out": "2027-07-13",
+      "ret": "2027-07-27",
+      "price": 4360.09,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$3,042.70 out + $3,067.29 back = $6,109.99 \"Total price\" shown on EVA's booking summary",
+      "price_breakdown": "$2,167.80 out + $2,192.29 back = $4,360.09 Total amount shown",
       "layovers_out_hours": [
-        2.92
+        3.42
       ],
       "layover_airports_out": [
-        "TPE"
+        "ICN"
       ],
       "layovers_ret_hours": [
-        4.42
+        11.33
       ],
       "layover_airports_ret": [
-        "TPE"
+        "ICN"
       ],
-      "flights": "BR49 + BR281 / BR282 + BR50",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
+      "flights": "KE032 + KE601 / KE602 + KE5031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     },
     {
-      "airline": "EVA Air",
+      "airline": "Korean Air",
       "to": "CEB",
-      "cabin": "Business",
+      "cabin": "Prestige",
       "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 6166.99,
+      "window": "Christmas 2027",
+      "out": "2027-12-06",
+      "ret": "2027-12-20",
+      "price": 4360.09,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "$3,071.70 out + $3,095.29 back = $6,166.99 \"Total price\" shown on EVA's booking summary",
-      "flights": "BR49 + Taipei connection / BR282 + Taipei connection",
-      "note": "1 stop each way via Taipei; layover hours were not read",
-      "book_url": "https://www.evaair.com/en-us/index.html",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "Premium Economy",
-      "cabin_class": "Premium Economy",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 2462.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Saving fare shown as round-trip minimum USD 1,820.79 + return difference USD 642.00 = USD 2,462.79 total shown at bottom",
+      "price_breakdown": "$2,167.80 out + $2,192.29 back = $4,360.09 Total amount shown",
       "layovers_out_hours": [
-        2.35
+        1.17
       ],
       "layover_airports_out": [
-        "SEA"
+        "ICN"
       ],
       "layovers_ret_hours": [
-        4.22
+        4.75
       ],
       "layover_airports_ret": [
-        "SFO"
+        "ICN"
       ],
-      "flights": "JX7031 + JX031 / JX012 + AA2488",
-      "note": "Mixed cabin: Premium Economy on STARLUX JX031/JX012, Economy on the Alaska/American connections",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
+      "flights": "KE032 + KE601 / KE602 + KE031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     },
     {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "First",
-      "cabin_class": "First Class",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 19524.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "USD 19,524.79 trip total shown at bottom after choosing First outbound (Full) and First return (Full)",
-      "layovers_out_hours": [
-        2.35
-      ],
-      "layover_airports_out": [
-        "SEA"
-      ],
-      "layovers_ret_hours": [
-        2.97
-      ],
-      "layover_airports_ret": [
-        "SEA"
-      ],
-      "flights": "JX7031 + JX031 / JX032 + JX7030",
-      "note": "Mixed cabin: First on STARLUX JX031/JX032, Business on the Alaska-operated legs",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "Business",
-      "cabin_class": "Business",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 6936.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Business Saving shown as round-trip minimum USD 3,984.79 + return difference USD 2,952.00 = USD 6,936.79 total shown at bottom",
-      "layovers_out_hours": [
-        2.35
-      ],
-      "layover_airports_out": [
-        "SEA"
-      ],
-      "layovers_ret_hours": [
-        4.22
-      ],
-      "layover_airports_ret": [
-        "SFO"
-      ],
-      "flights": "JX7031 + JX031 / JX012 + AA2488",
-      "note": "Business on STARLUX JX031/JX012; Alaska/American connections in their premium cabin",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "Premium Economy",
-      "cabin_class": "Premium Economy",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 2861.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Saving shown as round-trip minimum USD 2,281.79 + return difference USD 580.00 = USD 2,861.79 total shown at bottom",
-      "layovers_out_hours": [
-        1.73
-      ],
-      "layover_airports_out": [
-        "SFO"
-      ],
-      "layovers_ret_hours": [
-        8
-      ],
-      "layover_airports_ret": [
-        "SFO"
-      ],
-      "flights": "AA2320 + JX011 / JX012 + AA1198",
-      "note": "Mixed cabin: Premium Economy on STARLUX JX011/JX012, Economy on the American connections",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "Business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 7159.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Business Saving shown as round-trip minimum USD 4,430.79 + return difference USD 2,729.00 = USD 7,159.79 total shown at bottom",
-      "layovers_out_hours": [
-        2.05
-      ],
-      "layover_airports_out": [
-        "SEA"
-      ],
-      "layovers_ret_hours": [
-        7.82
-      ],
-      "layover_airports_ret": [
-        "SEA"
-      ],
-      "flights": "JX7035 + JX031 / JX032 + AS668",
-      "note": "Business on STARLUX JX031/JX032; Alaska connections in their first/business cabin",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "TPE",
-      "cabin": "First",
-      "cabin_class": "First Class",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 19524.79,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "USD 19,524.79 trip total shown at bottom after choosing First outbound (Full, shown from USD 10,613.79) and First return (Full USD 19,524.79)",
-      "layovers_out_hours": [
-        2.05
-      ],
-      "layover_airports_out": [
-        "SEA"
-      ],
-      "layovers_ret_hours": [
-        7.82
-      ],
-      "layover_airports_ret": [
-        "SEA"
-      ],
-      "flights": "JX7035 + JX031 / JX032 + AS668",
-      "note": "Mixed cabin: First on the STARLUX long-haul flights, Business on the US connections",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
-      "to": "CEB",
-      "cabin": "Business",
-      "cabin_class": "Business",
-      "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 8045.59,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Business Saving shown as round-trip minimum USD 8,045.59 + return difference USD 0.00 (Basic) = USD 8,045.59 total shown at bottom",
-      "layovers_out_hours": [
-        2.35,
-        2
-      ],
-      "layover_airports_out": [
-        "SEA",
-        "TPE"
-      ],
-      "layovers_ret_hours": [
-        1.67,
-        4.22
-      ],
-      "layover_airports_ret": [
-        "TPE",
-        "SFO"
-      ],
-      "flights": "JX7031 + JX031 + JX781 / JX784 + JX012 + AA2488",
-      "note": "2 stops each way (US gateway + Taipei)",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
+      "airline": "Korean Air",
       "to": "CEB",
       "cabin": "First",
       "cabin_class": "First Class",
       "window": "Next 30 days",
-      "out": "2027-01-19",
-      "ret": "2027-02-02",
-      "price": 22414.59,
+      "out": "2027-01-14",
+      "ret": "2027-01-28",
+      "price": 23599.69,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound First shown as round-trip minimum USD 16,208.59; after choosing return (Full USD 22,414.59) the trip total shown at bottom is USD 22,414.59",
+      "price_breakdown": "$11,785.30 out + $11,814.39 back = $23,599.69 Total amount shown",
       "layovers_out_hours": [
-        2.35,
-        2
+        11.18,
+        1.5
       ],
       "layover_airports_out": [
-        "SEA",
-        "TPE"
+        "ORD",
+        "ICN"
       ],
       "layovers_ret_hours": [
-        1.67,
-        4.22
+        3.17,
+        1.42
       ],
       "layover_airports_ret": [
-        "TPE",
-        "SFO"
+        "ICN",
+        "ATL"
       ],
-      "flights": "JX7031 + JX031 + JX781 / JX784 + JX012 + AA2488",
-      "note": "Mixed cabin: First only on the STARLUX US–Taipei flight; Business on the other legs",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
+      "flights": "AA3072 + KE038 + KE601 / KE602 + KE033 + DL961",
+      "note": "includes American/Delta connecting legs",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     },
     {
-      "airline": "Starlux",
-      "to": "CEB",
-      "cabin": "Business",
-      "cabin_class": "Business",
-      "window": "July 2027",
-      "out": "2027-07-13",
-      "ret": "2027-07-27",
-      "price": 7366.59,
-      "currency": "USD",
-      "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound Business Saving shown as round-trip minimum USD 7,366.59 + return difference USD 0.00 = USD 7,366.59 total shown at bottom",
-      "layovers_out_hours": [
-        2.05,
-        2.58
-      ],
-      "layover_airports_out": [
-        "SEA",
-        "TPE"
-      ],
-      "layovers_ret_hours": [
-        1.42,
-        2.63
-      ],
-      "layover_airports_ret": [
-        "TPE",
-        "LAX"
-      ],
-      "flights": "JX7035 + JX031 + JX781 / JX784 + JX002 + JX7604",
-      "note": "2 stops each way (US gateway + Taipei)",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
-    },
-    {
-      "airline": "Starlux",
+      "airline": "Korean Air",
       "to": "CEB",
       "cabin": "First",
       "cabin_class": "First Class",
       "window": "July 2027",
       "out": "2027-07-13",
       "ret": "2027-07-27",
-      "price": 20989.59,
+      "price": 23599.69,
       "currency": "USD",
       "price_is_round_trip_total": true,
-      "price_breakdown": "Outbound First shown as round-trip minimum USD 14,054.59; after choosing return (Full USD 20,989.59) the trip total shown at bottom is USD 20,989.59",
+      "price_breakdown": "$11,785.30 out + $11,814.39 back = $23,599.69 Total amount shown",
       "layovers_out_hours": [
-        2.05,
-        2.58
+        0.85,
+        2.25
       ],
       "layover_airports_out": [
-        "SEA",
-        "TPE"
+        "ATL",
+        "ICN"
       ],
       "layovers_ret_hours": [
-        1.42,
-        2.63
+        2.25,
+        1.42
       ],
       "layover_airports_ret": [
-        "TPE",
-        "LAX"
+        "ICN",
+        "ATL"
       ],
-      "flights": "JX7035 + JX031 + JX781 / JX784 + JX002 + JX7604",
-      "note": "Mixed cabin: First only on the STARLUX US–Taipei flight; Business on the other legs",
-      "book_url": "https://www.starlux-airlines.com/en-US",
-      "checked_at": "2026-12-29T20:09:00-06:00"
+      "flights": "DL839 + KE036 + KE601 / KE602 + KE033 + DL414",
+      "note": "includes Delta connecting legs",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "PVG",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "window": "Next 30 days",
+      "out": "2027-01-11",
+      "ret": "2027-01-25",
+      "price": 8307.49,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$4,142.80 out + $4,164.69 back = $8,307.49 Total amount shown",
+      "layovers_out_hours": [
+        4
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        14.33
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE5032 + KE893 / KE894 + KE5031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "PVG",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "window": "July 2027",
+      "out": "2027-07-11",
+      "ret": "2027-07-25",
+      "price": 8307.49,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$4,142.80 out + $4,164.69 back = $8,307.49 Total amount shown",
+      "layovers_out_hours": [
+        2.25
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        5.42
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE891 / KE894 + KE031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
+    },
+    {
+      "airline": "Korean Air",
+      "to": "PVG",
+      "cabin": "Prestige",
+      "cabin_class": "Business",
+      "window": "Christmas 2027",
+      "out": "2027-12-05",
+      "ret": "2027-12-19",
+      "price": 8307.49,
+      "currency": "USD",
+      "price_is_round_trip_total": true,
+      "price_breakdown": "$4,142.80 out + $4,164.69 back = $8,307.49 Total amount shown",
+      "layovers_out_hours": [
+        1.42
+      ],
+      "layover_airports_out": [
+        "ICN"
+      ],
+      "layovers_ret_hours": [
+        5.83
+      ],
+      "layover_airports_ret": [
+        "ICN"
+      ],
+      "flights": "KE032 + KE891 / KE894 + KE031",
+      "note": "Prestige Standard fare",
+      "book_url": "https://www.koreanair.com/us/en",
+      "checked_at": "2026-12-30T20:05:00-06:00"
     }
   ],
   "skipped": [
     {
-      "airline": "EVA Air",
-      "reason": "Shanghai (PVG) Business not checked: EVA's site showed a 'verification code' (CAPTCHA) page on that search, so EVA was stopped there"
+      "airline": "Cathay Pacific",
+      "reason": "Cathay's booking system was down tonight: searches showed 'System Maintenance' and then 'An error occurred... Please try again later' (HTTP 503)"
+    },
+    {
+      "airline": "Korean Air",
+      "reason": "First Class to Cebu for Christmas 2027: the fare calendar showed no First Class flights for Dec 5-25, 2027"
     }
   ],
   "not_offered": [
@@ -724,19 +348,14 @@
       "reason": "EVA Air doesn't have First Class (its top cabin is Royal Laurel Business)"
     },
     {
-      "airline": "EVA Air",
+      "airline": "Korean Air",
       "cabin_class": "Premium Economy",
-      "reason": "Cebu and Shanghai: EVA's results page says Premium Economy is only on its Americas/Europe-Taiwan flights; Taipei-Cebu/Pudong legs are Economy only"
+      "reason": "Korean Air's cabin menu only offers Economy, Prestige and First Class"
     },
     {
-      "airline": "United",
+      "airline": "Korean Air",
       "cabin_class": "First Class",
-      "reason": "United's DFW results to Taipei, Shanghai and Cebu show only Economy, Economy Plus, Premium Plus and Polaris columns - no First"
-    },
-    {
-      "airline": "Starlux",
-      "cabin_class": "Premium Economy",
-      "reason": "Cebu: a Premium Economy search DFW-Cebu returned only Business and First fares"
+      "reason": "To Taipei (TPE) and Shanghai (PVG): Korean Air's fare calendar said 'There are no flights available' in First Class for the January, July and December 2027 dates searched"
     }
   ]
 }
